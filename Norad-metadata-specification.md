@@ -1,0 +1,3 @@
+The **[Norad metadata specification](https://www.norad.no/globalassets/filer/partner/open-policy/version-1.0---metadata-specification---norad.pdf)** defines a standard format for describing datasets, ensuring interoperability and consistent metadata across Norad-funded projects. It supports traceability, discoverability, and reuse of data in international development and research contexts.
+
+For EcoTrain, the Norad metadata is provided in the [norad_metadata_specification.json](#) file. This file follows the Norad Metadata Specification, allowing compatibility with Norad-compliant workflows.

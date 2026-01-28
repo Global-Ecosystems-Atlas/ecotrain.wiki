@@ -10,4 +10,4 @@ The [Documentation](documentation) section describes the dataset structure, conv
 
 ## Releases
 
-The [Releases](releases) section documents dataset versions and changes over time. Each release page describes updates to the data, schema, or conventions to ensure traceability and consistency.
+The [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) section documents dataset versions and changes over time. Each release describes updates to the data, schema, or conventions to ensure traceability and consistency.

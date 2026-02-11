@@ -2,7 +2,7 @@
 
 ## [Documentation](documentation)
 <!-- -------------------- -->
-#### [EcoTrain specification](ecotrain-specification)
+#### [EcoTrain Training Dataset specification](ecotrain-training-dataset-specification)
 #### [STAC specification](stac-specification)
 #### [Norad metadata specification](norad-metadata-specification)
 

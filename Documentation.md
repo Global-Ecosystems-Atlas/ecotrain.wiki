@@ -1,6 +1,20 @@
-The Documentation section describes the specifications, structure, and conventions of the EcoTrain dataset. It provides a central reference for understanding the dataset and its use, and includes links to related resources. 
+This section describes the specifications, structure, and conventions of the EcoTrain datasets. It provides a central reference for understanding the datasets, their intended use, and related resources.
 
-EcoTrain is detailed on the [EcoTrain specification](ecotrain-specification) page. To complement this information, the following PDF documents are also available:
+The EcoTrain dataset suite consists of **four** main datasets:
+
+- **[EcoTrain Training Dataset](ecotrain-specification)**  
+Labelled points for training machine learning models; subset of the global sample.
+
+- **[EcoTrain Global Sample](#)**  
+Global reference dataset of all unlabelled points.
+
+- **[EcoTrain Global Grid](#)**  
+Reference spatial framework of 800 uniform grids dividing the Earth.
+
+- **[EcoTrain Unresolved Samples](#)**  
+Reviewed points that could not be confidently labelled; subset of the global sample.
+
+To complement this information, the following PDF documents are also available:
 * [Global Ecosystems Atlas Training and Validation Dataset: Design and Specification](#)
 * [Global Ecosystems Atlas Training and Validation Dataset: Standard Operating Procedures](#)
 

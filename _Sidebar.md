@@ -2,7 +2,10 @@
 
 ## [Documentation](documentation)
 <!-- -------------------- -->
-#### [EcoTrain Training Dataset specification](ecotrain-training-dataset-specification)
+#### [EcoTrain Training Dataset](ecotrain-training-dataset)
+#### [EcoTrain Global Sample](ecotrain-global-sample)
+#### [EcoTrain Global Grid](ecotrain-global-grid)
+#### [EcoTrain Unresolved Samples](ecotrain-unresolved-samples)
 #### [STAC specification](stac-specification)
 #### [Norad metadata specification](norad-metadata-specification)
 

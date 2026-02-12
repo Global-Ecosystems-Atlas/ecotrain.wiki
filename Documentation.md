@@ -2,7 +2,7 @@ This section describes the specifications, structure, and conventions of the Eco
 
 The EcoTrain dataset suite consists of **four** main datasets:
 
-- **[EcoTrain Training Dataset](ecotrain-specification)**  
+- **[EcoTrain Training Dataset](ecotrain-training-dataset)**  
 Labelled points for training machine learning models; subset of the global sample.
 
 - **[EcoTrain Global Sample](#)**  

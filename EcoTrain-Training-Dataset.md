@@ -37,7 +37,6 @@ Each feature corresponds to a single geospatial training sample, annotated with 
   * `Polygon` (`ecotrain_10m.geojson`)
   * `Polygon` (`ecotrain_100m.geojson`)
 * Feature type: `FeatureCollection`
-* STAC compatibility: GeoJSON FeatureCollection suitable for use as STAC Items or STAC-derived vector assets
 
 ### Geometry
 
@@ -107,7 +106,7 @@ Each feature corresponds to a single geospatial training sample, annotated with 
 
 ## Temporal coverage
 
-Observation period: **2025**
+Observation period: **2025-01-01** until present
 
 
 ## Spatial coverage

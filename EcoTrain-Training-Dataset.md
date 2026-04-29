@@ -116,21 +116,21 @@ Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 
 ## Conventions
 
-* Coordinates are expressed in **decimal degrees**
-* Longitude precedes latitude in GeoJSON geometry arrays
-* Latitude and longitude values are truncated to a maximum of **6 decimal places**
-* Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD
-* Spatial reference system is **WGS84 (EPSG:4326)** as per the GeoJSON specification
-* Percentage values are expressed as integers between **0 and 100**
-* Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010)
-* Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**
+* Coordinates are expressed in **decimal degrees**.
+* Longitude precedes latitude in GeoJSON geometry arrays.
+* Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+* Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+* Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
+* Percentage values are expressed as integers between **0 and 100**.
+* Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
+* Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 
 
 ## Glossary of Abbreviations
 
-* EFG: Ecosystem Functional Group
-* GEA: Global Ecosystems Atlas
-* GET: Global Ecosystem Typology
-* GPS: Global Positioning System
-* IUCN: International Union for Conservation of Nature
-* WGS84: World Geodetic System 1984
+* EFG: Ecosystem Functional Group.
+* GEA: Global Ecosystems Atlas.
+* GET: Global Ecosystem Typology.
+* GPS: Global Positioning System.
+* IUCN: International Union for Conservation of Nature.
+* WGS84: World Geodetic System 1984.

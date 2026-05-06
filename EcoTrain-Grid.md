@@ -16,6 +16,34 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 * **`ecotrain_grid.zip`**
   The 800-cell grid in zipped ESRI Shapefile format. Best for desktop GIS software like ArcGIS or QGIS.
 
+<table align="center">
+  <thead>
+    <tr>
+      <th colspan="3" align="center">
+        EcoTrain Grid v1.0.0
+      </th>
+    </tr>
+    <tr>
+      <th align="center">GeoJSON</th>
+      <th align="center">Shapefile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/v1_0_0/grid.geojson">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download GeoJSON">
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/v1_0_0/grid.zip">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Shapefile">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## Data format and structure
 
@@ -39,10 +67,10 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 
 | Property name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | -------- | --------------------------------------------------------------- | --------------------------------------------- |
-| id      | Unique numeric identifier for each grid cell | Integer | Yes      | Unique within the dataset | 516                          |
-| row_id  | Grid row identifier                          | Integer | Yes      | Range: 0-20               | 13                           |
-| col_id  | Grid column identifier                       | String  | Yes      | Range: A-NN               | KK                           |
-| grid_id | Concatenated unique grid identifier          | String  | Yes      | Unique within the dataset, format: col_id_row_id | KK_13 |
+| id      | Unique numeric identifier for each grid cell | Integer | Yes      | Unique within the dataset                        | 516   |
+| row_id  | Grid row identifier                          | Integer | Yes      | Range: 0-20                                      | 13    |
+| col_id  | Grid column identifier                       | String  | Yes      | Range: A-NN                                      | KK    |
+| grid_id | Concatenated unique grid cell identifier     | String  | Yes      | Unique within the dataset, format: col_id_row_id | KK_13 |
 
 
 ### Grid Identification System
@@ -50,10 +78,8 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 The grid is organised into a matrix of 40 columns and 20 rows, creating 800 unique cells.
 
 * Columns: Represented by letters from A through NN. The notation follows an alphabetical sequence: after reaching Z, the system continues with AA, BB, and so on.
-
 * Rows: Represented by integers from 1 to 20.
-
-* Cell ID: Each cell is identified by a unique string combining the column letter and row number (e.g., A_1, NN_20).
+* Cell ID: Each grid cell is identified by a unique string combining the column letter and row number (e.g., A_1, NN_20).
 
 
 ## Spatial coverage

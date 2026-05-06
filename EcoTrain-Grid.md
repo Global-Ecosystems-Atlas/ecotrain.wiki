@@ -1,8 +1,10 @@
 ## Overview
 
-The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the EcoTrain training dataset. This grid ensures consistent spatial support for machine learning workflows and data distribution.
+The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the **[EcoTrain Training Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-dataset)**. This grid ensures consistent spatial support for machine learning workflows and data distribution.
 
-<img width="2560" height="1299" alt="ecotrain_global_grid_v1_0_0_map" src="https://github.com/user-attachments/assets/868b59e5-f070-487e-9333-b3d49c25d539" />
+<p align="center">
+<img width="960" height="487" alt="ecotrain_global_grid_v1_0_0_map_thumbnail" src="https://github.com/user-attachments/assets/22feff15-4cff-48a7-b314-a75fb9c5b3b0" />
+</p>
 
 ## Files included
 
@@ -29,7 +31,7 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 | Field       | Description                                  |
 | ----------- | -------------------------------------------- |
 | geometry    | GeoJSON geometry object                      |
-| type        | `Point` or `Polygon`, depending on file      |
+| type        | `Polygon`                                    |
 | coordinates | Longitude, Latitude (decimal degrees, WGS84) |
 
 
@@ -45,7 +47,7 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 
 ### Grid Identification System
 
-The grid is organized into a matrix of 40 columns and 20 rows, creating 800 unique cells.
+The grid is organised into a matrix of 40 columns and 20 rows, creating 800 unique cells.
 
 * Columns: Represented by letters from A through NN. The notation follows an alphabetical sequence: after reaching Z, the system continues with AA, BB, and so on.
 

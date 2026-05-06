@@ -5,10 +5,10 @@ The EcoTrain dataset suite consists of **four** main datasets:
 - **[EcoTrain Training Dataset](ecotrain-training-dataset)**  
 Labelled points for training machine learning models; subset of the global sample.
 
-- **[EcoTrain Global Sample](#)**  
+- **[EcoTrain Sample](#)**  
 Global reference dataset of all unlabelled points.
 
-- **[EcoTrain Global Grid](#)**  
+- **[EcoTrain Grid](#)**  
 Reference spatial framework of 800 uniform grids dividing the Earth.
 
 - **[EcoTrain Unresolved Samples](#)**  

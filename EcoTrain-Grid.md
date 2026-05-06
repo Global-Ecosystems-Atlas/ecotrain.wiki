@@ -2,6 +2,7 @@
 
 The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the EcoTrain training dataset. This grid ensures consistent spatial support for machine learning workflows and data distribution.
 
+<img width="2560" height="1299" alt="ecotrain_global_grid_v1_0_0_map" src="https://github.com/user-attachments/assets/868b59e5-f070-487e-9333-b3d49c25d539" />
 
 ## Files included
 

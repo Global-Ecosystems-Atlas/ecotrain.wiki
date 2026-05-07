@@ -31,12 +31,12 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/v1_0_0/grid.geojson">
+        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.geojson">
           <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download GeoJSON">
         </a>
       </td>
       <td align="center">
-        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/v1_0_0/grid.zip">
+        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.zip">
           <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Shapefile">
         </a>
       </td>

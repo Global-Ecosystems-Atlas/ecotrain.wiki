@@ -41,19 +41,13 @@ Each feature corresponds to a single geospatial training sample, annotated with 
   <tbody>
     <tr>
       <td align="center">
-        <a href="#">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Points">
-        </a>
+        Coming soon
       </td>
       <td align="center">
-        <a href="#">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download 10 m Polygons">
-        </a>
+        Coming soon
       </td>
       <td align="center">
-        <a href="#">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download 100 m Polygons">
-        </a>
+        Coming soon
       </td>
     </tr>
   </tbody>

@@ -9,6 +9,10 @@ The **EcoTrain Training Dataset** consists of three GeoJSON vector datasets repr
 
 In EcoTrain, each GeoJSON feature represents **one training sample**, and each GeoJSON file represents a **training dataset** at a specific spatial support.
 
+<p align="center">
+<img width="960" height="487" alt="ecotrain_training_data_v0_1_3_map_thumbnail" src="https://github.com/user-attachments/assets/2b554316-e88e-4dc2-a559-016441463897" />
+</p>
+
 
 ## Files included
 

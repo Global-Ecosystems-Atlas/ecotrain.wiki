@@ -38,14 +38,6 @@ Each feature corresponds to a single geospatial training sample, annotated with 
   * `Polygon` (`ecotrain_100m.geojson`)
 * Feature type: `FeatureCollection`
 
-### Geometry
-
-| Field       | Description                                  |
-| ----------- | -------------------------------------------- |
-| geometry    | GeoJSON geometry object                      |
-| type        | `Point` or `Polygon`, depending on file      |
-| coordinates | Longitude, Latitude (decimal degrees, WGS84) |
-
 
 ### Feature properties (data dictionary)
 

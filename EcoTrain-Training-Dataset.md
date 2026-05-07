@@ -39,9 +39,9 @@ Each feature corresponds to a single geospatial training sample, annotated with 
 * Feature type: `FeatureCollection`
 
 
-### Feature properties (data dictionary)
+### Data dictionary
 
-| Property name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
+| Field name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | -------- | --------------------------------------------------------------- | --------------------------------------------- |
 | latitude                            | Latitude of the reference GPS location                                                                              | Float   | Yes      | Decimal degrees, truncated to 6 decimal places                  | -19.169063                                    |
 | longitude                           | Longitude of the reference GPS location                                                                             | Float   | Yes      | Decimal degrees, truncated to 6 decimal places                  | 146.846677                                    |

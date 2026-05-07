@@ -25,6 +25,40 @@ Three GeoJSON files are provided. They share an identical attribute schema and d
 
 Each feature corresponds to a single geospatial training sample, annotated with environmental, methodological, and interpretation metadata.
 
+<table align="center">
+  <thead>
+    <tr>
+      <th colspan="3" align="center">
+        EcoTrain Training Dataset (latest)
+      </th>
+    </tr>
+    <tr>
+      <th align="center">Points</th>
+      <th align="center">Polygons 10 m</th>
+      <th align="center">Polygons 100 m</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="#">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Points">
+        </a>
+      </td>
+      <td align="center">
+        <a href="#">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download 10 m Polygons">
+        </a>
+      </td>
+      <td align="center">
+        <a href="#">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download 100 m Polygons">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## Data format and structure
 

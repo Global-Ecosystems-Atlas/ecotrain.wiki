@@ -6,6 +6,7 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 <img width="960" height="487" alt="ecotrain_global_grid_v1_0_0_map_thumbnail" src="https://github.com/user-attachments/assets/22feff15-4cff-48a7-b314-a75fb9c5b3b0" />
 </p>
 
+
 ## Files included
 
 The EcoTrain Grid is provided in two formats to ensure compatibility across different geospatial workflows:

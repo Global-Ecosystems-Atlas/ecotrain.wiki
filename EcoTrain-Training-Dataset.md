@@ -1,6 +1,6 @@
 ## Overview
 
-The **EcoTrain Training Dataset** consists of three GeoJSON vector datasets representing **Ecosystem Functional Group (EFG)** training data as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. These datasets are designed for use in Earth observation, spatial modelling, and machine learning workflows, and are compatible with **[STAC](https://stacspec.org)**-compliant geospatial data systems.
+The **EcoTrain Training Dataset** consists of three GeoJSON vector datasets representing **Ecosystem Functional Group (EFG)** training data as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. These datasets are designed for use in Earth observation, spatial modelling, and machine learning workflows.
 
 ### Definitions
 

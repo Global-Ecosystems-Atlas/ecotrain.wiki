@@ -20,7 +20,7 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
   <thead>
     <tr>
       <th colspan="3" align="center">
-        EcoTrain Grid v1.0.0
+        EcoTrain Grid (latest)
       </th>
     </tr>
     <tr>
@@ -53,14 +53,6 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 * Coordinate reference system: WGS84 (EPSG:4326)
 * Geometry type: `Polygon`
 * Feature type: `FeatureCollection`
-
-### Geometry
-
-| Field       | Description                                  |
-| ----------- | -------------------------------------------- |
-| geometry    | GeoJSON geometry object                      |
-| type        | `Polygon`                                    |
-| coordinates | Longitude, Latitude (decimal degrees, WGS84) |
 
 
 ### Feature properties (data dictionary)

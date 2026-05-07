@@ -49,29 +49,29 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 
 ### Format
 
-* File format: GeoJSON ([RFC 7946](https://datatracker.ietf.org/doc/html/rfc7946))
+* File formats: GeoJSON ([RFC 7946](https://datatracker.ietf.org/doc/html/rfc7946)) and ESRI Shapefile
 * Coordinate reference system: WGS84 (EPSG:4326)
 * Geometry type: `Polygon`
-* Feature type: `FeatureCollection`
+* Feature type: `FeatureCollection` (GeoJSON) / `Feature` (Shapefile)
 
 
-### Feature properties (data dictionary)
+### Data dictionary
 
-| Property name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
+| Field name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | -------- | --------------------------------------------------------------- | --------------------------------------------- |
 | id      | Unique numeric identifier for each grid cell | Integer | Yes      | Unique within the dataset                        | 516   |
-| row_id  | Grid row identifier                          | Integer | Yes      | Range: 0-20                                      | 13    |
 | col_id  | Grid column identifier                       | String  | Yes      | Range: A-NN                                      | KK    |
+| row_id  | Grid row identifier                          | Integer | Yes      | Range: 0-20                                      | 13    |
 | grid_id | Concatenated unique grid cell identifier     | String  | Yes      | Unique within the dataset, format: col_id_row_id | KK_13 |
 
 
 ### Grid Identification System
 
-The grid is organised into a matrix of 40 columns and 20 rows, creating 800 unique cells.
+The grid is organised into a matrix of 40 columns and 20 rows, creating 800 unique grid cells.
 
 * Columns: Represented by letters from A through NN. The notation follows an alphabetical sequence: after reaching Z, the system continues with AA, BB, and so on.
 * Rows: Represented by integers from 1 to 20.
-* Cell ID: Each grid cell is identified by a unique string combining the column letter and row number (e.g., A_1, NN_20).
+* Grid cell ID: Each grid cell is identified by a unique string combining the column letter and row number (e.g., A_1, NN_20).
 
 
 ## Spatial coverage

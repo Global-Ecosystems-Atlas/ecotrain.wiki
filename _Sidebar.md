@@ -9,9 +9,7 @@
 #### [STAC specification](stac-specification)
 #### [Norad metadata specification](norad-metadata-specification)
 
-## [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases)
+## [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) (latest)
 <!-- -------------------- -->
-#### [Training Dataset v0.1.3](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.3)
-#### [Training Dataset v0.1.2](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.2)
-#### [Training Dataset v0.1.1](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.1)
-#### [Training Dataset v0.1.0](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.0)
+#### [Training Dataset v0.1.4](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.4)
+#### [Grid v1.0.0](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/grid-v1.0.0

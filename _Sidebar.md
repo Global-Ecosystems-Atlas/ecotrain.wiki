@@ -10,5 +10,5 @@
 
 ## [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases)
 <!-- -------------------- -->
-#### [Training Dataset v0.1.7](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.7)
+#### [Training Dataset v0.1.7](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.8)
 #### [Grid v1.0.0](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/grid-v1.0.0)

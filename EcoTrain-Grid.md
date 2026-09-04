@@ -59,7 +59,7 @@ The EcoTrain Grid is provided in three formats to ensure compatibility across di
 
 ### Format
 
-* File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://geoparquet.org/).
+* File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md).
 * Coordinate reference system: WGS84 (EPSG:4326)
 * Geometry type: `Polygon`
 * Feature type: `FeatureCollection` (GeoJSON) / `Feature` (Shapefile) / `row` (GeoParquet)
@@ -96,9 +96,9 @@ Global coverage.
 * Longitude precedes latitude in GeoJSON geometry arrays.
 * Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
 * Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-* GeoParquet geometries are stored as WKB, as suggested by the [GeoParquet specification](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb).
+* GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
 * GeoParquet files use Snappy compression.
-* Polygon rings follow counterclockwise winding order, as suggested by the [GeoParquet specification](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation).
+* Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
 
 
 ## Glossary of Abbreviations

@@ -6,9 +6,8 @@
 #### [EcoTrain Sample](ecotrain-sample)
 #### [EcoTrain Grid](ecotrain-grid)
 #### [STAC specification](stac-specification)
-#### [Norad metadata specification](norad-metadata-specification)
 
-## [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases)
+## [Latest releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases)
 <!-- -------------------- -->
 #### [Training Dataset v0.1.8](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/v0.1.8)
 #### [Grid v1.0.0](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases/tag/grid-v1.0.0)

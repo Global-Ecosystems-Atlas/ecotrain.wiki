@@ -9,24 +9,28 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 
 ## Files included
 
-The EcoTrain Grid is provided in two formats to ensure compatibility across different geospatial workflows:
+The EcoTrain Grid is provided in three formats to ensure compatibility across different geospatial workflows:
 
-* **`ecotrain_grid.geojson`**
+* **`ecotrain_grid_v1_0_0.geojson`**
   The 800-cell grid in GeoJSON format. Best for web-based GIS and Python environments.
 
-* **`ecotrain_grid.zip`**
+* **`ecotrain_grid_v1_0_0.zip`**
   The 800-cell grid in zipped ESRI Shapefile format. Best for desktop GIS software like ArcGIS or QGIS.
+
+* **`ecotrain_grid_v1_0_0.parquet`**
+  The 800-cell grid in GeoParquet format. Best for cloud-native and large-scale analytical workflows (e.g. BigQuery, Google Earth Engine).
 
 <table align="center">
   <thead>
     <tr>
       <th colspan="3" align="center">
-        EcoTrain Grid (latest)
+        EcoTrain Grid (v1.0.0 - latest)
       </th>
     </tr>
     <tr>
       <th align="center">GeoJSON</th>
       <th align="center">Shapefile</th>
+      <th align="center">GeoParquet</th>
     </tr>
   </thead>
   <tbody>
@@ -41,6 +45,11 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
           <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Shapefile">
         </a>
       </td>
+      <td align="center">
+        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.parquet">
+          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download GeoParquet">
+        </a>
+      </td>
     </tr>
   </tbody>
 </table>
@@ -50,10 +59,10 @@ The EcoTrain Grid is provided in two formats to ensure compatibility across diff
 
 ### Format
 
-* File formats: GeoJSON ([RFC 7946](https://datatracker.ietf.org/doc/html/rfc7946)) and ESRI Shapefile
+* File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://geoparquet.org/).
 * Coordinate reference system: WGS84 (EPSG:4326)
 * Geometry type: `Polygon`
-* Feature type: `FeatureCollection` (GeoJSON) / `Feature` (Shapefile)
+* Feature type: `FeatureCollection` (GeoJSON) / `Feature` (Shapefile) / `row` (GeoParquet)
 
 
 ### Data dictionary

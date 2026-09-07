@@ -6,9 +6,7 @@ The **EcoTrain Training and Validation Dataset** represents **Ecosystem Function
 ### Definitions
 
 * **Training dataset**: A collection of labeled data used to train, calibrate, or validate models.
-* **Training sample (data point)**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata.
-
-A training sample combines a **geometry** (its location) with a set of **properties** (its attributes). The term used to describe this geometry/properties combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses **training sample** as the generic, format-independent term throughout.
+* **Training sample (data point)**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of properties (its attributes). The term used to describe this geometry/properties combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
 
 <p align="center">
 <img width="960" height="487" alt="ecotrain_training_data_v0_1_8_map_thumbnail" src="https://github.com/user-attachments/assets/2bf01298-3c70-42b9-95a8-f9d34863c91b" />

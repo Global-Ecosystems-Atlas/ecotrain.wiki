@@ -1,6 +1,7 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset** consists of three vector datasets representing **Ecosystem Functional Group (EFG)** training data as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. These datasets are designed for use in Earth observation, spatial modelling, and machine learning workflows.
+The **EcoTrain Training and Validation Dataset** represents **Ecosystem Functional Group (EFG)** training data, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon), across four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
+
 
 ### Definitions
 
@@ -186,7 +187,7 @@ Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 
 ### Ecosystem Functional Group (EFG) coverage
 
-The EcoTrain Training and Validation dataset contains Ecosystem Functional Groups (EFGs) as defined in the IUCN Global Ecosystem Typology, with most training samples acquired through satellite imagery interpretation. However, coverage across all EFGs is not exhaustive, for two main reasons:
+The EcoTrain Training and Validation Dataset contains Ecosystem Functional Groups (EFGs) as defined in the IUCN Global Ecosystem Typology, with most training samples acquired through satellite imagery interpretation. However, coverage across all EFGs is not exhaustive, for two main reasons:
 
 1. **Some EFGs are underrepresented** due to their inherently rare occurrence in nature:
    - SM1.2 Anchialine pools

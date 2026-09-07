@@ -62,7 +62,6 @@ The EcoTrain Grid is provided in three formats to ensure compatibility across di
 * File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md).
 * Coordinate reference system: WGS84 (EPSG:4326)
 * Geometry type: `Polygon`
-* Feature type: `FeatureCollection` (GeoJSON) / `Feature` (Shapefile) / `row` (GeoParquet)
 
 
 ### Data dictionary

@@ -204,6 +204,14 @@ The EcoTrain Training and Validation Dataset contains Ecosystem Functional Group
 
    > The one exception is SM1.2 Anchialine pools. Unlike the other entries in this list, the pool itself can sometimes be visible in satellite imagery, which is why it appears above as underrepresented rather than entirely absent.
 
+### Coordinate consistency with the EcoTrain Sample dataset
+
+Points in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding `sample_id` in the [EcoTrain Sample dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample). In practice, a small number of points in the Training and Validation Dataset may be slightly shifted relative to their original coordinates in the Sample dataset.
+
+This can happen due to coordinate reprojection or rounding errors during the annotation process, when data is imported into or exported from the annotation software (OlmoEarth). This effect is more likely to occur near the poles, where projection distortion is greatest.
+
+Almost all annotated points retain their exact original coordinates. For any point that may have shifted, the shift is guaranteed to be under **1 metre**, a threshold considered acceptable in the context of ecosystem mapping.
+
 
 ## Conventions
 

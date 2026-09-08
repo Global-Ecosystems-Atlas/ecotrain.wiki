@@ -18,11 +18,13 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 > Since the CSV format does not natively support geometry data, geometries are represented using the Well-Known Text (WKT) format in the `geometry` column.
 <br>
 
+<div align="center"><b>⚠️ The data will be publicly available at the end of the year ⚠️</b></div><br>
+
 <table align="center">
   <thead>
     <tr>
       <th colspan="4" align="center">
-        EcoTrain Training Dataset (v0.1.8 - latest)
+        EcoTrain Training and Validation Dataset (v0.1.8 - latest)
       </th>
     </tr>
     <tr>

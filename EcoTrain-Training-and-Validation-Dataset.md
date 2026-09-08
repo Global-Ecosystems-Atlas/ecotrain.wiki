@@ -1,12 +1,6 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset** represents **Ecosystem Functional Group (EFG)** training data, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
-
-
-### Definitions
-
-* **Training dataset**: A collection of labeled data used to train, calibrate, or validate models.
-* **Training sample (data point)**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of properties (its attributes). The term used to describe this geometry/properties combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
+The **EcoTrain Training and Validation Dataset** represents **Ecosystem Functional Group (EFG)** training data, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location, at which the EFG is assessed within a 10 m box and a 100 m box centered on that point. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
 
 <p align="center">
 <img width="960" height="487" alt="ecotrain_training_data_v0_1_8_map_thumbnail" src="https://github.com/user-attachments/assets/2bf01298-3c70-42b9-95a8-f9d34863c91b" />
@@ -17,9 +11,9 @@ The **EcoTrain Training and Validation Dataset** represents **Ecosystem Function
 
 The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: **GeoJSON**, **zipped ESRI Shapefile**, **GeoParquet**, and **CSV**. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
 
-* **`ecotrain_pts`** Point geometry at the reference GPS location
-* **`ecotrain_10m`** Square polygon (10 m x 10 m) centred on the reference GPS location
-* **`ecotrain_100m`** Square polygon (100 m x 100 m) centred on the reference GPS location
+- **`ecotrain_pts`** Point geometry at the reference GPS location
+- **`ecotrain_10m`** Square polygon (10 m x 10 m) centred on the reference GPS location
+- **`ecotrain_100m`** Square polygon (100 m x 100 m) centred on the reference GPS location
 
 > Since the CSV format does not natively support geometry data, geometries are represented using the Well-Known Text (WKT) format in the `geometry` column.
 <br>
@@ -99,16 +93,22 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 </table>
 
 
+## Definitions
+
+- **Training dataset**: A collection of labeled data used to train, calibrate, or validate models.
+- **Training sample (data point)**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of properties (its attributes). The term used to describe this geometry/properties combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
+
+
 ## Data format and structure
 
 ### Format
 
-* File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and CSV.
-* Coordinate reference system: WGS84 (EPSG:4326)
-* Geometry type:
-  * `Point` (`ecotrain_pts`)
-  * `Polygon` (`ecotrain_10m`)
-  * `Polygon` (`ecotrain_100m`)
+- File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and CSV.
+- Coordinate reference system: WGS84 (EPSG:4326)
+- Geometry type:
+  - `Point` (`ecotrain_pts`)
+  - `Polygon` (`ecotrain_10m`)
+  - `Polygon` (`ecotrain_100m`)
 
 
 ### Data dictionary
@@ -215,26 +215,26 @@ Almost all annotated points retain their exact original coordinates. For any poi
 
 ## Conventions
 
-* Text fields are UTF-8 encoded across all formats.
-* Coordinates are expressed in **decimal degrees**.
-* Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-* Longitude precedes latitude in GeoJSON geometry arrays.
-* Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
-* GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
-* GeoParquet files use Snappy compression.
-* Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
-* Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
-* Percentage values are expressed as integers between **0 and 100**.
-* Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
-* Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
-* Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
+- Text fields are UTF-8 encoded across all formats.
+- Coordinates are expressed in **decimal degrees**.
+- Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Longitude precedes latitude in GeoJSON geometry arrays.
+- Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
+- GeoParquet files use Snappy compression.
+- Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
+- Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
+- Percentage values are expressed as integers between **0 and 100**.
+- Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
+- Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
+- Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 
 
 ## Glossary of Abbreviations
 
-* EFG: Ecosystem Functional Group.
-* GEA: Global Ecosystems Atlas.
-* GET: Global Ecosystem Typology.
-* GPS: Global Positioning System.
-* IUCN: International Union for Conservation of Nature.
-* WGS84: World Geodetic System 1984.
+- EFG: Ecosystem Functional Group.
+- GEA: Global Ecosystems Atlas.
+- GET: Global Ecosystem Typology.
+- GPS: Global Positioning System.
+- IUCN: International Union for Conservation of Nature.
+- WGS84: World Geodetic System 1984.

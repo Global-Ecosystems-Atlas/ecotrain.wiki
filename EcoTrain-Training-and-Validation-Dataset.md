@@ -183,6 +183,23 @@ Observation period: **2025-01-01** until present
 Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 
 
+## Conventions
+
+- Text fields are UTF-8 encoded across all formats.
+- Coordinates are expressed in **decimal degrees**.
+- Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Longitude precedes latitude in GeoJSON geometry arrays.
+- Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
+- GeoParquet files use Snappy compression.
+- Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
+- Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
+- Percentage values are expressed as integers between **0 and 100**.
+- Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
+- Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
+- Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
+
+
 ## Known Limitations
 
 ### Ecosystem Functional Group (EFG) coverage
@@ -213,23 +230,6 @@ Points in the EcoTrain Training and Validation Dataset are expected to share ide
 This can happen due to coordinate reprojection or rounding errors during the annotation process, when data is imported into or exported from the annotation software (OlmoEarth). This effect is more likely to occur near the poles, where projection distortion is greatest.
 
 Almost all annotated points retain their exact original coordinates. For any point that may have shifted, the shift is guaranteed to be under **1 metre**, a threshold considered acceptable in the context of ecosystem mapping.
-
-
-## Conventions
-
-- Text fields are UTF-8 encoded across all formats.
-- Coordinates are expressed in **decimal degrees**.
-- Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-- Longitude precedes latitude in GeoJSON geometry arrays.
-- Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
-- GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
-- GeoParquet files use Snappy compression.
-- Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
-- Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
-- Percentage values are expressed as integers between **0 and 100**.
-- Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
-- Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
-- Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 
 
 ## Glossary of Abbreviations

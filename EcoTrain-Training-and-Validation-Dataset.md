@@ -115,6 +115,8 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 ### Data dictionary
 
+> Short field names are used exclusively in the ESRI Shapefile format, which imposes a 10-character limit on field names. All other formats use the standard field name.
+
 | Field name                          | Short field name | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
 | ----------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | -------- | --------------------------------------------------------------- | --------------------------------------------- |
 | latitude                            | latitude         | Latitude of the reference GPS location                                                                              | Float   | Yes      | Decimal degrees, truncated to 6 decimal places                  | -19.169063                                    |
@@ -168,9 +170,6 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 | get_efg_pixel_val_secondary_100m    | efg2v_100m       | Standard numeric pixel value for secondary EFG at 100 m                                                             | Integer | Yes      | Range: 0-255                                                    | 49                                            |
 | get_biome_pixel_val_secondary_100m  | bio2v_100m       | Standard numeric pixel value for secondary biome at 100 m                                                           | Integer | Yes      | Range: 0-25                                                     | 7                                             |
 | get_realm_pixel_val_secondary_100m  | rea2v_100m       | Standard numeric pixel value for secondary realm at 100 m                                                           | Integer | Yes      | Range: 0-10                                                     | 1                                             |
-<br>
-
-> Short field names are used exclusively in the ESRI Shapefile format, which imposes a 10-character limit on field names. All other formats use the standard field name.
 
 
 ## Temporal coverage

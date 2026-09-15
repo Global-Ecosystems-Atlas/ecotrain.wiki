@@ -66,12 +66,12 @@ The EcoTrain Grid is provided in three formats to ensure compatibility across di
 
 ### Data dictionary
 
-| Field name                       | Description                                                                                                         | Type    | Required | Notes                                                           | Example                                       |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | -------- | --------------------------------------------------------------- | --------------------------------------------- |
-| id      | Unique numeric identifier for each grid cell | Integer | Yes      | Unique within the dataset                        | 516   |
-| col_id  | Grid column identifier                       | String  | Yes      | Range: A-NN                                      | KK    |
-| row_id  | Grid row identifier                          | Integer | Yes      | Range: 0-20                                      | 13    |
-| grid_id | Concatenated unique grid cell identifier     | String  | Yes      | Unique within the dataset, format: col_id_row_id | KK_13 |
+| Field name | Description                                  | Type    | Required | Format            | Constraint                   | Example |
+| ---------- | -------------------------------------------- | ------- | -------- | ----------------- | ---------------------------- | ------- |
+| id         | Unique numeric identifier for each grid cell | Integer | Yes      |                   | Unique within the dataset    | 516     |
+| col_id     | Grid column identifier                       | String  | Yes      |                   | Range: A–NN                  | KK      |
+| row_id     | Grid row identifier                          | Integer | Yes      |                   | Range: 0–20                  | 13      |
+| grid_id    | Concatenated unique grid cell identifier     | String  | Yes      | `col_id`_`row_id` | Unique within the dataset    | KK_13   |
 
 
 ### Grid Identification System

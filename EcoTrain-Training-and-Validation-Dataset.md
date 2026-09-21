@@ -213,8 +213,8 @@ Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 - Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 - GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
 - GeoParquet files use Snappy compression.
-- Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
-- Since the CSV format does not natively support geometry data, geometries are represented using the Well-Known Text (WKT) format in the `geometry` column.
+- GeoParquet polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
+- CSV files store geometry data in the `geometry` column using the Well-Known Text (WKT) format.
 
 
 ## Known Limitations

@@ -3,7 +3,7 @@
 ## [Documentation](documentation)
 <!-- -------------------- -->
 #### [EcoTrain Training and Validation Dataset](ecotrain-training-and-validation-dataset)
-#### [EcoTrain Sample](ecotrain-sample)
+#### [EcoTrain Unlabelled Points](ecotrain-unlabelled-points)
 #### [EcoTrain Grid](ecotrain-grid)
 #### [STAC specification](stac-specification)
 

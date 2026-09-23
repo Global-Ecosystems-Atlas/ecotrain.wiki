@@ -95,7 +95,8 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 ## Definitions
 
 - **Training dataset**: A collection of labeled data used to train, calibrate, or validate models.
-- **Training sample (data point)**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of fields (its attributes). The term used to describe this geometry/fields combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
+- **Sample point**: A geographic location selected for interpretation, consisting only of a geometry (its location) with no associated interpretation metadata. Once annotated, a sample point becomes a training sample.
+- **Training sample**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of fields (its attributes). The term used to describe this geometry/fields combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
 
 
 ## Methodology
@@ -245,7 +246,7 @@ The EcoTrain Training and Validation Dataset contains Ecosystem Functional Group
 
 ### Coordinate consistency with the EcoTrain Sample dataset
 
-Points in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding `sample_id` in the [EcoTrain Sample dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample). In practice, a small number of points in the Training and Validation Dataset may be slightly shifted relative to their original coordinates in the Sample dataset.
+Points in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding `sample_id` in the [EcoTrain Sample Points dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points). In practice, a small number of points in the Training and Validation Dataset may be slightly shifted relative to their original coordinates in the Sample Points dataset.
 
 This can happen due to coordinate reprojection or rounding errors during the annotation process, when data is imported into or exported from the annotation software (OlmoEarth). This effect is more likely to occur near the poles, where projection distortion is greatest.
 

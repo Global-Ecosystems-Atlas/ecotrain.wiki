@@ -95,7 +95,7 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 ## Definitions
 
 - **Training dataset**: A collection of labeled data used to train, calibrate, or validate models.
-- **Sample point**: A geographic location selected for interpretation, consisting only of a geometry (its location) with no associated interpretation metadata. Once annotated, a sample point becomes a training sample.
+- **Sample point**: A geographic location selected for interpretation, consisting only of a geometry (its location) with no associated interpretation metadata. Once interpreted (annotated), a sample point becomes a training sample.
 - **Training sample**: An individual labeled observation within a training dataset, associated with a specific geographic location and interpretation metadata. A training sample combines a geometry (its location) with a set of fields (its attributes). The term used to describe this geometry/fields combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
 
 

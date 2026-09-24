@@ -244,7 +244,7 @@ The EcoTrain Training and Validation Dataset contains Ecosystem Functional Group
 3. **MFT1.1 Coastal river deltas are not mapped as a discrete EFG**, because they are inherently mosaics of other functional groups rather than a spatially uniform, independently identifiable unit.
 
 
-### Coordinate consistency with the EcoTrain Sample dataset
+### Coordinate consistency with the EcoTrain Sample Points dataset
 
 Points in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding `sample_id` in the [EcoTrain Sample Points dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points). In practice, a small number of points in the Training and Validation Dataset may be slightly shifted relative to their original coordinates in the Sample Points dataset.
 

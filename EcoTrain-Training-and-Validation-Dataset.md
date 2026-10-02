@@ -21,7 +21,7 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
   <thead>
     <tr>
       <th colspan="4" align="center">
-        EcoTrain Training and Validation Dataset (v0.1.8 - latest)
+        EcoTrain Training and Validation Dataset (v0.1.9 - latest)
       </th>
     </tr>
     <tr>

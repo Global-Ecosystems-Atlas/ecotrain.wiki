@@ -104,17 +104,17 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 ### Sampling strategy
 
-Each sample point is assigned one of four sampling strategies, which describe how its location was selected:
-- **`Stratified`** — the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions).
-- **`Interactive`** — the sample point is manually placed by the annotator at locations of interest, rather than drawn from the stratified design.
-- **`Validation`** — the sample pointe reuses the location and identifier of an existing `Stratified` sample point but is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
-- **`Refinement`**: the sample point is placed in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
+Each training sample is assigned one of four sampling strategies, which describe how its location was chosen:
+- **`Stratified`** — the location is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions).
+- **`Interactive`** — the location is chosen manually by the annotator at locations of interest, rather than drawn from the stratified design.
+- **`Validation`** — the location and identifier are reused from an existing `Stratified`, and the training sample is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
+- **`Refinement`**: the location is chosen in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
 
 ### Dominant vs. secondary EFG
 
 For each scale (10 m and 100 m), a training sample may be assigned up to two Ecosystem Functional Groups (EFGs): a **dominant** EFG and, where relevant, a **secondary** EFG. This distinction reflects the relative spatial extent of each EFG within the box centred on the reference location, not the annotator's confidence or the probability of one classification over the other.
 
-For example, at the 100 m scale, a sample area might contain a river bordered by a strip of rainforest. The annotator identifies characteristics consistent with both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ for the river itself, and is confident that the surrounding vegetation is _T1.1 Tropical/Subtropical lowland rainforests_. Because the river occupies more of the 100 m area than the rainforest, it is recorded as the dominant EFG — with the annotator choosing whichever of _F1.2_ or _F1.5_ best matches the river's characteristics — and the rainforest is recorded as the secondary EFG. The secondary EFG is therefore the ecosystem type covering less area within the sample, not a lower-confidence alternative to the dominant classification.
+For example, at the 100 m scale, the box might contain a river bordered by a strip of rainforest. The annotator identifies characteristics consistent with both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ for the river itself, and is confident that the surrounding vegetation is _T1.1 Tropical/Subtropical lowland rainforests_. Because the river occupies more of the 100 m area than the rainforest, it is recorded as the dominant EFG — with the annotator choosing whichever of _F1.2_ or _F1.5_ best matches the river's characteristics — and the rainforest is recorded as the secondary EFG. The secondary EFG is therefore the ecosystem type covering less area within the sample, not a lower-confidence alternative to the dominant classification.
 
 
 ## Data format and structure

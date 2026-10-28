@@ -104,10 +104,11 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 ### Sampling strategy
 
-Training samples are assigned one of three sampling strategies:
-- **`Stratified`** — samples are selected using a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions).
-- **`Interactive`** — samples are manually placed by the annotator at locations of interest, rather than drawn from the stratified design.
-- **`Validation`** — samples reuse the location and identifier of an existing stratified sample but are independently annotated by a different analyst, to support assessment of inter-annotator agreement.
+Each sample point is assigned one of four sampling strategies, which describe how its location was selected:
+- **`Stratified`** — the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions).
+- **`Interactive`** — the sample point is manually placed by the annotator at locations of interest, rather than drawn from the stratified design.
+- **`Validation`** — the sample pointe reuses the location and identifier of an existing `Stratified` sample point but is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
+- **`Refinement`**: the sample point is placed in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
 
 ### Dominant vs. secondary EFG
 
@@ -143,7 +144,7 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 | grid_id | grid_id | Identifier of the EcoTrain grid cell containing the training sample | String | Yes | | Values as defined by the EcoTrain Grid identification system | KK_13 |
 | dataset_id | dataset_id | Identifier of the training dataset from which the training sample originates | String | Yes | | | ecotrain_training_data |
 | method | method | Source of the information used to annotate the training sample | String | Yes | | Allowed values: `Satellite imagery`, `Fieldwork` | Satellite imagery |
-| sample_type | samp_type | Sampling strategy used to select the training sample | String | Yes | | Allowed values: `Stratified`, `Interactive`, `Validation` (see [Sampling strategy](#sampling-strategy)) | Interactive |
+| sample_type | samp_type | Sampling strategy used to select the training sample | String | Yes | | Allowed values: `Stratified`, `Interactive`, `Validation`, `Refinement` (see [Sampling strategy](#sampling-strategy)) | Interactive |
 | get_version | get_v | Version of the IUCN Global Ecosystem Typology (GET) used to annotate the training sample | String | Yes | vX.Y | | v2.1 |
 | annotation_date | annot_date | Most recent date on which the training sample was annotated | Date | Yes | YYYY-MM-DD | | 2026-06-01 |
 | valid_start_date | start_date | Start date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-01-01 |

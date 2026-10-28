@@ -1,6 +1,6 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset** represents **Ecosystem Functional Group (EFG)** training data, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location, at which the EFG is annotated within a 10 m box and a 100 m box centered on that point. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
+The **EcoTrain Training and Validation Dataset** represents **Ecosystem Functional Group (EFG)** training data, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
 
 <p align="center">
 <img width="960" height="473" alt="ecotrain_training_data_v0_1_9_map_thumbnail" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b" />
@@ -154,27 +154,27 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 | reviewer_name | rev_name | Name of the person who provided an independent review of the training sample, if applicable | String | No | | | |
 | annotator_comment | annot_com | Comment from the annotator providing additional context for the training sample | String | No | | | Vine thicket along Nelly Bay Road |
 | reviewer_comment | rev_com | Comment from the reviewer providing additional context or feedback | String | No | | | |
-| get_efg_code_dominant_10m | efg_10m | Code of the dominant EFG within a 10 m box centered on the reference location | String | Yes | RealmBiome.EFG | Values as defined by the GET | T1.2 |
-| get_efg_name_dominant_10m | efgn_10m | Name of the dominant EFG within a 10 m box centered on the reference location | String | Yes | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
-| get_biome_name_dominant_10m | bion_10m | Name of the dominant biome within a 10 m box centered on the reference location | String | Yes | | Values as defined by the GET | Tropical-subtropical forests biome |
-| get_realm_name_dominant_10m | rean_10m | Name of the dominant realm within a 10 m box centered on the reference location | String | Yes | | Values as defined by the GET | Terrestrial |
-| homogeneity_estimate_dominant_10m | hom_10m | Percentage area covered by the dominant EFG within the 10 m box centered on the reference location | Integer | Yes | | Range: 0–100 | 100 |
-| get_efg_code_dominant_100m | efg_100m | Code of the dominant EFG within a 100 m box centered on the reference location | String | No | RealmBiome.EFG | Values as defined by the GET | T1.2 |
-| get_efg_name_dominant_100m | efgn_100m | Name of the dominant EFG within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
-| get_biome_name_dominant_100m | bion_100m | Name of the dominant biome within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Tropical-subtropical forests biome |
-| get_realm_name_dominant_100m | rean_100m | Name of the dominant realm within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Terrestrial |
-| homogeneity_estimate_dominant_100m | hom_100m | Percentage area covered by the dominant EFG within the 100 m box centered on the reference location | Integer | No | | Range: 0–100 | 90 |
+| get_efg_code_dominant_10m | efg_10m | Code of the dominant EFG within a 10 m box centred on the reference location | String | Yes | RealmBiome.EFG | Values as defined by the GET | T1.2 |
+| get_efg_name_dominant_10m | efgn_10m | Name of the dominant EFG within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
+| get_biome_name_dominant_10m | bion_10m | Name of the dominant biome within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical-subtropical forests biome |
+| get_realm_name_dominant_10m | rean_10m | Name of the dominant realm within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Terrestrial |
+| homogeneity_estimate_dominant_10m | hom_10m | Percentage area covered by the dominant EFG within the 10 m box centred on the reference location | Integer | Yes | | Range: 0–100 | 100 |
+| get_efg_code_dominant_100m | efg_100m | Code of the dominant EFG within a 100 m box centred on the reference location | String | No | RealmBiome.EFG | Values as defined by the GET | T1.2 |
+| get_efg_name_dominant_100m | efgn_100m | Name of the dominant EFG within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
+| get_biome_name_dominant_100m | bion_100m | Name of the dominant biome within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical-subtropical forests biome |
+| get_realm_name_dominant_100m | rean_100m | Name of the dominant realm within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Terrestrial |
+| homogeneity_estimate_dominant_100m | hom_100m | Percentage area covered by the dominant EFG within the 100 m box centred on the reference location | Integer | No | | Range: 0–100 | 90 |
 | confidence_level_dominant | efg_conf | Confidence level in the annotation of the dominant EFG and its homogeneity at the 10 m and 100 m scales | Integer | Yes | | Range: 1–5 (1 = very low, 2 = low, 3 = medium, 4 = high, 5 = very high) | 3 |
-| get_efg_code_secondary_10m | efg2_10m | Code of the secondary EFG within a 10 m box centered on the reference location, if present | String | No | RealmBiome.EFG | Values as defined by the GET | |
-| get_efg_name_secondary_10m | efg2n_10m | Name of the secondary EFG within a 10 m box centered on the reference location | String | No | | Values as defined by the GET | |
-| get_biome_name_secondary_10m | bio2n_10m | Name of the secondary biome within a 10 m box centered on the reference location | String | No | | Values as defined by the GET | |
-| get_realm_name_secondary_10m | rea2n_10m | Name of the secondary realm within a 10 m box centered on the reference location | String | No | | Values as defined by the GET | |
-| homogeneity_estimate_secondary_10m | hom2_10m | Percentage area covered by the secondary EFG within the 10 m box centered on the reference location | Integer | No | | Range: 0–100 | |
-| get_efg_code_secondary_100m | efg2_100m | Code of the secondary EFG within a 100 m box centered on the reference location, if present | String | No | RealmBiome.EFG | Values as defined by the GET | T7.4 |
-| get_efg_name_secondary_100m | efg2n_100m | Name of the secondary EFG within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Urban and industrial ecosystems |
-| get_biome_name_secondary_100m | bio2n_100m | Name of the secondary biome within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Intensive land-use biome |
-| get_realm_name_secondary_100m | rea2n_100m | Name of the secondary realm within a 100 m box centered on the reference location | String | No | | Values as defined by the GET | Terrestrial |
-| homogeneity_estimate_secondary_100m | hom2_100m | Percentage area covered by the secondary EFG within the 100 m box centered on the reference location | Integer | No | | Range: 0–100 | 10 |
+| get_efg_code_secondary_10m | efg2_10m | Code of the secondary EFG within a 10 m box centred on the reference location, if present | String | No | RealmBiome.EFG | Values as defined by the GET | |
+| get_efg_name_secondary_10m | efg2n_10m | Name of the secondary EFG within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | |
+| get_biome_name_secondary_10m | bio2n_10m | Name of the secondary biome within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | |
+| get_realm_name_secondary_10m | rea2n_10m | Name of the secondary realm within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | |
+| homogeneity_estimate_secondary_10m | hom2_10m | Percentage area covered by the secondary EFG within the 10 m box centred on the reference location | Integer | No | | Range: 0–100 | |
+| get_efg_code_secondary_100m | efg2_100m | Code of the secondary EFG within a 100 m box centred on the reference location, if present | String | No | RealmBiome.EFG | Values as defined by the GET | T7.4 |
+| get_efg_name_secondary_100m | efg2n_100m | Name of the secondary EFG within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Urban and industrial ecosystems |
+| get_biome_name_secondary_100m | bio2n_100m | Name of the secondary biome within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Intensive land-use biome |
+| get_realm_name_secondary_100m | rea2n_100m | Name of the secondary realm within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Terrestrial |
+| homogeneity_estimate_secondary_100m | hom2_100m | Percentage area covered by the secondary EFG within the 100 m box centred on the reference location | Integer | No | | Range: 0–100 | 10 |
 | confidence_level_secondary | efg2_conf | Confidence level in the annotation of the secondary EFG and its homogeneity at the 10 m and 100 m scales | Integer | No | | Range: 1–5 (1 = very low, 2 = low, 3 = medium, 4 = high, 5 = very high) | 5 |
 | get_efg_pixel_val_dominant_10m | efgv_10m | Standard numeric pixel value for dominant EFG at 10 m | Integer | Yes | | Range: 1–170 (0 = no data, 255 = not referable). Values as defined by the GEA standard classification scheme. | 2 |
 | get_biome_pixel_val_dominant_10m | biov_10m | Standard numeric pixel value for dominant biome at 10 m | Integer | Yes | | Range: 1–25 (0 = no data, 255 = not referable). Values as defined by the GEA standard classification scheme. | 1 |

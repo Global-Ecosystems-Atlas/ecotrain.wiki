@@ -239,22 +239,22 @@ Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 The EcoTrain Training and Validation Dataset contains Ecosystem Functional Groups (EFGs) as defined in the IUCN Global Ecosystem Typology, with most training samples annotated through satellite imagery interpretation. However, coverage across all EFGs is not exhaustive for the following reasons:
 
 1. **Some EFGs are underrepresented** due to their inherently rare occurrence in nature:
-   - F2.8 Artesian springs and oases
-   - F2.9 Geothermal pools and wetlands
-   - M4.1 Submerged artificial structures
+   - _F2.8 Artesian springs and oases_
+   - _F2.9 Geothermal pools and wetlands_
+   - _M4.1 Submerged artificial structures_
 
 2. **Some EFGs, biomes, or realms are not represented or only rarely represented**, since their physical nature makes them nearly impossible to detect using satellite imagery:
-   - S Subterranean realm
-   - SF Subterranean-Freshwater realm
-   - SM Subterranean-Marine realm
-   - M2 Pelagic ocean waters biome
-   - M3 Deep sea floors biome
-   - F2.10 Subglacial lakes
+   - _S Subterranean_ realm
+   - _SF Subterranean-Freshwater_ realm
+   - _SM Subterranean-Marine_ realm
+   - _M2 Pelagic ocean waters_ biome
+   - _M3 Deep sea floors_ biome
+   - _F2.10 Subglacial lakes_
    <br>
 
-   > A few EFGs may still be present where part of the ecosystem is visible from above. For example, the pool of SM1.2 Anchialine pools can sometimes be visible in satellite imagery, and cave or tunnel entrances can be visible for the S realm.
+   > A few EFGs may still be present where part of the ecosystem is visible from above. For example, the pool of _SM1.2 Anchialine pools_ can sometimes be visible in satellite imagery, and cave or tunnel entrances can be visible for the _S Subterranean_ realm.
 
-3. **MFT1.1 Coastal river deltas are not mapped as a discrete EFG**, because they are inherently mosaics of other functional groups rather than a spatially uniform, independently identifiable unit.
+3. **_MFT1.1 Coastal river deltas_ are not mapped as a discrete EFG**, because they are inherently mosaics of other functional groups rather than a spatially uniform, independently identifiable unit.
 
 
 ### Coordinate consistency with the EcoTrain Sample Points dataset

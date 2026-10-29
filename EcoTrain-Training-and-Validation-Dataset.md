@@ -106,8 +106,8 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 ### Sampling strategy
 
-Each sample point is selected using one of four sampling strategies. The strategy is recorded in the `sample_type` field of the resulting training sample.
-- **`Stratified`**: the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions).
+Each sample point is selected using one of four sampling strategies.
+- **`Stratified`**: the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions) (see [EcoTrain Sample Points dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points)).
 - **`Interactive`**: the sample point is manually placed by the annotator at a location of interest, rather than drawn from the stratified design.
 - **`Validation`**: the sample point reuses the location and identifier of an existing `Stratified` sample point and is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
 - **`Refinement`**: the sample point is placed in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.

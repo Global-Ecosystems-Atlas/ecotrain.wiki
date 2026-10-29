@@ -239,12 +239,11 @@ Global coverage across terrestrial, marine, freshwater, and subterranean realms.
 The EcoTrain Training and Validation Dataset contains Ecosystem Functional Groups (EFGs) as defined in the IUCN Global Ecosystem Typology, with most training samples annotated through satellite imagery interpretation. However, coverage across all EFGs is not exhaustive for the following reasons:
 
 1. **Some EFGs are underrepresented** due to their inherently rare occurrence in nature:
-   - SM1.2 Anchialine pools
    - F2.8 Artesian springs and oases
    - F2.9 Geothermal pools and wetlands
    - M4.1 Submerged artificial structures
 
-2. **Some EFGs, biomes, or realms are not represented at all**, since their physical nature makes them impossible to detect using satellite imagery:
+2. **Some EFGs, biomes, or realms are not represented or only rarely represented**, since their physical nature makes them nearly impossible to detect using satellite imagery:
    - S Subterranean realm
    - SF Subterranean-Freshwater realm
    - SM Subterranean-Marine realm
@@ -253,7 +252,7 @@ The EcoTrain Training and Validation Dataset contains Ecosystem Functional Group
    - F2.10 Subglacial lakes
    <br>
 
-   > The one exception is SM1.2 Anchialine pools. Unlike the other entries in this list, the pool itself can sometimes be visible in satellite imagery, which is why it appears above as underrepresented rather than entirely absent.
+   > A few EFGs may still be present where part of the ecosystem is visible from above. For example, the pool of SM1.2 Anchialine pools can sometimes be visible in satellite imagery, and cave or tunnel entrances can be visible for the S realm.
 
 3. **MFT1.1 Coastal river deltas are not mapped as a discrete EFG**, because they are inherently mosaics of other functional groups rather than a spatially uniform, independently identifiable unit.
 

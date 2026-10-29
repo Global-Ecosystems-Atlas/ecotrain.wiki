@@ -5,7 +5,7 @@ The **EcoTrain Training and Validation Dataset** is a collection of training sam
 <p align="center">
 <img width="960" height="473" alt="ecotrain_training_data_v0_1_9_map_thumbnail" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
 <br>
-<em>Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9).</em>
+<em>Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)</em>
 </p>
 
 
@@ -117,6 +117,16 @@ Each sample point is selected using one of four sampling strategies.
 A sample point is annotated in two boxes centred on its reference location: a 10 m box and a 100 m box. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG covers more of the box than the secondary EFG. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
 
 For example, at the 100 m scale, the box might contain a river bordered by a strip of rainforest. The annotator identifies characteristics consistent with both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ for the river itself, and is confident that the surrounding vegetation is _T1.1 Tropical/Subtropical lowland rainforests_. Because the river occupies more of the 100 m area than the rainforest, it is recorded as the dominant EFG — with the annotator choosing whichever of _F1.2_ or _F1.5_ best matches the river's characteristics — and the rainforest is recorded as the secondary EFG. The secondary EFG is therefore the EFG covering less area within the 100 m box, not a lower-confidence alternative to the dominant EFG.
+
+<p align="center">
+<img width="600" height="400" alt="dominant_secondary_efgs_example" src="https://github.com/user-attachments/assets/fbd9f89d-4c14-4b73-bf3e-16b9ff8699dd" />
+<br>
+<em>
+Dominant and secondary EFGs <br>
+10 m box — dominant: F1.X, secondary: none <br>
+100 m box — dominant: F1.X, secondary: T1.1
+</em>
+</p>
 
 
 ## Data format and structure

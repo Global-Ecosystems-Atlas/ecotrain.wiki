@@ -1,9 +1,9 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset** is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas](https://www.globalecosystemsatlas.org)** initiative and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
+The **EcoTrain Training and Validation Dataset** is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org)** initiative and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
 
 <p align="center">
-<img width="960" height="473" alt="ecotrain_training_data_v0_1_9_map_thumbnail" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
+<img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
 <br>
 <em>Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)</em>
 </p>
@@ -119,12 +119,12 @@ A sample point is annotated in two boxes centred on its reference location: a 10
 For example, at the 100 m scale, the box might contain a river bordered by a strip of rainforest. The annotator identifies characteristics consistent with both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ for the river itself, and is confident that the surrounding vegetation is _T1.1 Tropical/Subtropical lowland rainforests_. Because the river occupies more of the 100 m box than the rainforest, it is recorded as the dominant EFG — with the annotator choosing whichever of _F1.2_ or _F1.5_ best matches the river's characteristics — and the rainforest is recorded as the secondary EFG. The secondary EFG is therefore the EFG covering less area within the 100 m box, not a lower-confidence alternative to the dominant EFG.
 
 <p align="center">
-<img width="600" height="400" alt="dominant_secondary_efgs_example" src="https://github.com/user-attachments/assets/fbd9f89d-4c14-4b73-bf3e-16b9ff8699dd" />
+<img width="600" height="400" alt="Dominant and secondary EFGs example" src="https://github.com/user-attachments/assets/fbd9f89d-4c14-4b73-bf3e-16b9ff8699dd" />
 <br>
 <em>
 Dominant and secondary EFGs <br>
-10 m box — dominant: F1.X, secondary: none <br>
-100 m box — dominant: F1.X, secondary: T1.1
+10 m box: dominant F1.X, no secondary EFG <br>
+100 m box: dominant F1.X, secondary T1.1
 </em>
 </p>
 
@@ -150,8 +150,8 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 
 | Field name | Short field name | Description | Type | Required | Format | Constraint | Example |
 | ---------- | ---------------- | ----------- | ---- | -------- | ------ | ---------- | ------- |
-| longitude | longitude | Longitude of the reference GPS location, in decimal degrees | Float | Yes | | Truncated to 6 decimal places | 146.846677 |
-| latitude | latitude | Latitude of the reference GPS location, in decimal degrees | Float | Yes | | Truncated to 6 decimal places | -19.169063 |
+| longitude | longitude | Longitude of the reference GPS location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | 146.846677 |
+| latitude | latitude | Latitude of the reference GPS location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | -19.169063 |
 | sample_id | sample_id | Identifier of the training sample, unique except for `Validation` training samples, which share the sample_id of their `Stratified` counterpart | Integer | Yes | | | 38167 |
 | grid_id | grid_id | Identifier of the EcoTrain grid cell containing the training sample | String | Yes | | Values as defined by the EcoTrain Grid identification system | KK_13 |
 | dataset_id | dataset_id | Identifier of the training dataset from which the training sample originates | String | Yes | | | ecotrain_training_data |
@@ -162,7 +162,7 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 | valid_start_date | start_date | Start date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-01-01 |
 | valid_end_date | end_date | End date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-12-31 |
 | data_provider | provider | Organisation or project providing the training sample | String | Yes | | | Global Ecosystems Atlas |
-| data_producer | producer | Group responsible for producing the training sample | String | Yes | | | JCU Global Ecology Lab | 
+| data_producer | producer | Group that annotated the training sample | String | Yes | | | JCU Global Ecology Lab | 
 | annotator_name | annot_name | Name of the person who annotated the training sample | String | Yes | | | Frankie |
 | reviewer_name | rev_name | Name of the person who provided an independent review of the training sample, if applicable | String | No | | | |
 | annotator_comment | annot_com | Comment from the annotator providing additional context for the training sample | String | No | | | Vine thicket along Nelly Bay Road |
@@ -210,33 +210,33 @@ Observation period: **2025-01-01** until present
 
 ## Spatial coverage
 
-Global coverage across terrestrial, marine, freshwater, and subterranean realms.
+Global coverage.
 
 
 ## Conventions
 
-- Text fields are UTF-8 encoded across all formats.
+- Text fields are UTF-8 encoded for all formats.
 - Missing or not-applicable values are encoded as [tbd — confirm per format (empty string in CSV/GeoJSON, `null` in GeoParquet, blank in Shapefile DBF)].
 - Coordinates are expressed in **decimal degrees**.
-- Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Coordinate reference system is **WGS84 (EPSG:4326)** for all formats, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
 - Longitude precedes latitude in GeoJSON geometry arrays.
-- Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- Latitude and longitude values are rounded to **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
 - Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
 - Percentage values are expressed as integers between **0 and 100**.
 - Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
 - Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
-- Pixel value encodings follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
+- Pixel values follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 - GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
 - GeoParquet files use Snappy compression.
 - GeoParquet polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
 - CSV files store geometry data in the `geometry` column using the Well-Known Text (WKT) format.
 
 
-## Known Limitations
+## Known limitations
 
 ### Ecosystem Functional Group coverage
 
-The EcoTrain Training and Validation Dataset contains Ecosystem Functional Groups (EFGs) as defined in the IUCN Global Ecosystem Typology, with most training samples annotated through satellite imagery interpretation. However, coverage across all EFGs is not exhaustive for the following reasons:
+Most training samples are annotated through satellite imagery interpretation, which limits the coverage across EFGs. Coverage is not exhaustive for the following reasons:
 
 1. **Some EFGs are underrepresented** due to their inherently rare occurrence in nature:
    - _F2.8 Artesian springs and oases_
@@ -266,7 +266,7 @@ This can happen due to coordinate reprojection or rounding errors during the ann
 Almost all training samples retain their exact original coordinates. Where a shift does occur, it is guaranteed to be under **1 metre**, a threshold considered acceptable in the context of ecosystem mapping.
 
 
-## Glossary of Abbreviations
+## Glossary of abbreviations
 
 - EFG: Ecosystem Functional Group.
 - GEA: Global Ecosystems Atlas.

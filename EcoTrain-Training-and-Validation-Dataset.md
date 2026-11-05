@@ -125,12 +125,11 @@ The 10 m box centred on the reference location lies entirely within the river, s
 The secondary EFG is therefore never the unchosen alternative to the dominant EFG (in this example, _F1.2_). When present, it is always the EFG covering the second largest area of the box.
 
 <p align="center">
-<img width="600" height="400" alt="Dominant and secondary EFGs example" src="https://github.com/user-attachments/assets/fbd9f89d-4c14-4b73-bf3e-16b9ff8699dd" />
+<img width="600" height="400" alt="Dominant and secondary EFGs example" src="https://github.com/user-attachments/assets/743d13c9-df76-4f03-bb33-340a603e5c27" />
 <br>
 <em>
-Dominant and secondary EFGs <br>
-10 m box: dominant F1.X, no secondary EFG <br>
-100 m box: dominant F1.X, secondary T1.1
+10 m box: dominant F1.5 / no secondary EFG <br>
+100 m box: dominant F1.5 / secondary T1.1
 </em>
 </p>
 

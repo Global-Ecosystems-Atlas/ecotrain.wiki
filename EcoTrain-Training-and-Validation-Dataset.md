@@ -1,6 +1,6 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset** is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference GPS location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org)** initiative and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
+The **EcoTrain Training and Validation Dataset** is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset contributes to the **[Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org)** initiative and is designed for use in Earth observation, spatial modelling, and machine learning workflows.
 
 <p align="center">
 <img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
@@ -13,9 +13,9 @@ The **EcoTrain Training and Validation Dataset** is a collection of training sam
 
 The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: **GeoJSON**, **zipped ESRI Shapefile**, **GeoParquet**, and **CSV**. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
 
-- **`ecotrain_pts`** — Point geometry at the reference GPS location
-- **`ecotrain_10m`** — Square polygon (10 m x 10 m) centred on the reference GPS location
-- **`ecotrain_100m`** — Square polygon (100 m x 100 m) centred on the reference GPS location
+- **`ecotrain_pts`** — Point geometry at the reference location
+- **`ecotrain_10m`** — Square polygon (10 m x 10 m) centred on the reference location
+- **`ecotrain_100m`** — Square polygon (100 m x 100 m) centred on the reference location
 
 <div align="center"><b>⚠️ The data will be publicly available at the end of the year ⚠️</b></div><br>
 
@@ -114,9 +114,15 @@ Each sample point is selected using one of four sampling strategies.
 
 ### Dominant vs. secondary EFG
 
-A sample point is annotated in two boxes centred on its reference location: a 10 m box and a 100 m box. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG covers more of the box than the secondary EFG. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
+A sample point is annotated in two boxes centred on its reference location: a 10 m box and a 100 m box. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG is the one covering the largest area of the box, and the secondary EFG the one covering the second largest. If a box contains more than two EFGs, only these two are recorded. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
 
-For example, at the 100 m scale, the box might contain a river bordered by a strip of rainforest. The annotator identifies characteristics consistent with both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ for the river itself, and is confident that the surrounding vegetation is _T1.1 Tropical/Subtropical lowland rainforests_. Because the river occupies more of the 100 m box than the rainforest, it is recorded as the dominant EFG — with the annotator choosing whichever of _F1.2_ or _F1.5_ best matches the river's characteristics — and the rainforest is recorded as the secondary EFG. The secondary EFG is therefore the EFG covering less area within the 100 m box, not a lower-confidence alternative to the dominant EFG.
+For example, consider a sample point on a river bordered by a strip of rainforest.
+
+In the 100 m box centred on the reference location, the river covers more area than the rainforest, so the river is the dominant EFG. The annotator recognises characteristics of both _F1.2 Permanent lowland rivers_ and _F1.5 Seasonal lowland rivers_ in the river, and has to choose one. In this example, the annotator chooses _F1.5_ over _F1.2_, because seasonality is the main ecological driver of the river, and records _F1.5_ as the dominant EFG. The surrounding vegetation, which the annotator is confident is _T1.1 Tropical/Subtropical lowland rainforests_, covers less of the box and is recorded as the secondary EFG.
+
+The 10 m box centred on the reference location lies entirely within the river, so the box is homogeneous. _F1.5_ is again recorded as the dominant EFG, and no secondary EFG is recorded, because the secondary EFG is defined by spatial extent and no other EFG covers any part of the 10 m box. _F1.2_, the alternative the annotator did not choose, is not recorded as a secondary EFG either, because it describes the same river and not a different part of the box.
+
+The secondary EFG is therefore never the unchosen alternative to the dominant EFG (in this example, _F1.2_). When present, it is always the EFG covering the second largest area of the box.
 
 <p align="center">
 <img width="600" height="400" alt="Dominant and secondary EFGs example" src="https://github.com/user-attachments/assets/fbd9f89d-4c14-4b73-bf3e-16b9ff8699dd" />
@@ -150,8 +156,8 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 
 | Field name | Short field name | Description | Type | Required | Format | Constraint | Example |
 | ---------- | ---------------- | ----------- | ---- | -------- | ------ | ---------- | ------- |
-| longitude | longitude | Longitude of the reference GPS location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | 146.846677 |
-| latitude | latitude | Latitude of the reference GPS location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | -19.169063 |
+| longitude | longitude | Longitude of the reference location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | 146.846677 |
+| latitude | latitude | Latitude of the reference location, in decimal degrees | Float | Yes | | Rounded to 6 decimal places | -19.169063 |
 | sample_id | sample_id | Identifier of the training sample, unique except for `Validation` training samples, which share the sample_id of their `Stratified` counterpart | Integer | Yes | | | 38167 |
 | grid_id | grid_id | Identifier of the EcoTrain grid cell containing the training sample | String | Yes | | Values as defined by the EcoTrain Grid identification system | KK_13 |
 | dataset_id | dataset_id | Identifier of the training dataset from which the training sample originates | String | Yes | | | ecotrain_training_data |
@@ -271,6 +277,5 @@ Almost all training samples retain their exact original coordinates. Where a shi
 - EFG: Ecosystem Functional Group.
 - GEA: Global Ecosystems Atlas.
 - GET: Global Ecosystem Typology.
-- GPS: Global Positioning System.
 - IUCN: International Union for Conservation of Nature.
 - WGS84: World Geodetic System 1984.

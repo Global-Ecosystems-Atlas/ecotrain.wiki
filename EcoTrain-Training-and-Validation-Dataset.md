@@ -98,7 +98,7 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 - **Sample point**: A geographic location selected for annotation, consisting of a geometry (its location) and a set of fields that have not yet been populated.
 - **Annotate**: To populate the fields of a sample point by applying expert knowledge to what is observed at that location.
-- **Training sample**: A sample point that has been annotated, consisting of a geometry (its location) and its populated fields. The term used to describe this geometry/fields combination differs by file format — a _Feature_ in GeoJSON, a _Record_ in Shapefile, and so on. To avoid confusion across formats, this document uses training sample as the generic, format-independent term throughout.
+- **Training sample**: A sample point that has been annotated, consisting of a geometry (its location) and its populated fields.
 - **Training dataset**: A collection of training samples used to train, calibrate, or validate models.
 
 

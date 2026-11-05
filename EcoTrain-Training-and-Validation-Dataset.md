@@ -112,7 +112,7 @@ Each sample point is selected using one of four sampling strategies.
 - **`Validation`**: the sample point reuses the location and identifier of an existing `Stratified` sample point and is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
 - **`Refinement`**: the sample point is manually placed by an annotator in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
 
-### Dominant vs. secondary EFG
+### Dominant and secondary EFG
 
 A sample point is annotated in two boxes centred on its reference location: a 10 m box and a 100 m box. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG is the one covering the largest area of the box, and the secondary EFG the one covering the second largest. If a box contains more than two EFGs, only these two are recorded. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
 

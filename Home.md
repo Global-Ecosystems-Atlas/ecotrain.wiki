@@ -28,7 +28,7 @@ These documents are static, while this wiki is a living document that evolves wi
 
 ## Release notes
 
-To view the latest changes and updates to the dataset, visit the [release notes](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) page.
+To view the latest changes and updates to the datasets, visit the [release notes](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) page.
 
 
 ## Report an issue

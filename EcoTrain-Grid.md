@@ -103,5 +103,4 @@ Global coverage.
 ## Glossary of Abbreviations
 
 * GIS: Geographic Information System.
-* GPS: Global Positioning System.
 * WGS84: World Geodetic System 1984.

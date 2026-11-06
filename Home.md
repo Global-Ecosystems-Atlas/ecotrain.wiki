@@ -1,13 +1,15 @@
 # EcoTrain wiki
 
-EcoTrain is a suite of geospatial datasets that provide reference data for the study, modelling, and mapping of **Ecosystem Functional Groups**, based on the [Global Ecosystem Typology](https://global-ecosystems.org/). The datasets are designed to support a wide range of applications in ecosystem analysis, research, and environmental decision-making. They are structured for interoperability, allowing integration with common geospatial and analytical tools. By providing standardised, high-quality data on Ecosystem Functional Groups, EcoTrain enables consistent and reliable analyses across the world, supporting both scientific research and practical environmental management.
+The [**EcoTrain Training and Validation Dataset**](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Training-and-Validation-Dataset), often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). It is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the **[Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org)** initiative.
 
-This wiki provides an overview of the EcoTrain dataset specifications, metadata conventions, and version histories. The EcoTrain Training Dataset is **not yet publicly available** and is planned for public release in **late 2026**. Requests for early access to the training data can be directed to [Nick Murray](mailto:nicholas.murray@jcu.edu.au) or [William Masson](mailto:william.masson@jcu.edu.au).
+EcoTrain is complemented by two datasets. The [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Sample-Points) provide the locations selected for annotation, and the [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Grid) provides the grid cells used to organise it.
 
-## Documentation
 
-The [Documentation](documentation) section describes the dataset structures, conventions, and specifications, and provides references to relevant standards with which it is compatible, such as STAC and the Norad metadata specification.
+## Downloads
+<br>
+<div align="center">
 
-## Releases
+[![EcoTrain downloads](https://img.shields.io/badge/EcoTrain-Downloads-2ea44f?style=for-the-badge)](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Downloads)
+</div>
 
-The [Releases](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) section documents training dataset versions and changes over time. Each release describes updates to the data, schema, or conventions to ensure traceability and consistency.
+

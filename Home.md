@@ -1,8 +1,8 @@
 # EcoTrain wiki
 
-The [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Training-and-Validation-Dataset), often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). It is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
+The [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset), often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). It is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
 
-The EcoTrain Training and Validation Dataset is complemented by two datasets, the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Sample-Points) and the [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Grid).
+The EcoTrain Training and Validation Dataset is complemented by two datasets, the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points) and the [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid).
 
 
 ## Downloads
@@ -20,8 +20,8 @@ The EcoTrain Training and Validation Dataset is complemented by two datasets, th
 
 This wiki is complemented by two documents that describe the design and production of EcoTrain in greater detail:
 
-- [EcoTrain: Design and specification of a training and validation dataset to support global ecosystem mapping]([link])
-- [EcoTrain: Standard Operating Procedure for the development of a global training and validation dataset representing Ecosystem Functional Groups]([link])
+- [EcoTrain: Design and specification of a training and validation dataset to support global ecosystem mapping](#)
+- [EcoTrain: Standard Operating Procedure for the development of a global training and validation dataset representing Ecosystem Functional Groups](#)
 
 These documents are static, while this wiki is a living document that evolves with the dataset. In case of discrepancy, the wiki prevails.
 

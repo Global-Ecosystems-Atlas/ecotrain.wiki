@@ -1,3 +1,0 @@
-The **[SpatioTemporal Asset Catalog (STAC)](https://stacspec.org)** is a standard for describing geospatial datasets in a structured, machine-readable format. It enables interoperability between geospatial catalogs, simplifies data discovery, and supports automation in geospatial workflows.
-
-For EcoTrain, the STAC metadata is provided in the [collection.json](https://github.com/Global-Ecosystems-Atlas/ecotrain/blob/main/collection.json) file. This file conforms to the STAC specification, allowing integration with STAC-compliant tools and platforms.

@@ -7,9 +7,8 @@ EcoTrain is complemented by two datasets. The [EcoTrain Sample Points](https://g
 
 ## Downloads
 <br>
-<div align="center">
-
-[![EcoTrain downloads](https://img.shields.io/badge/EcoTrain-Downloads-2ea44f?style=for-the-badge)](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Downloads)
-</div>
-
-
+<p align="center">
+  <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/EcoTrain-Downloads">
+    <img src="https://img.shields.io/badge/EcoTrain-Downloads-2ea44f?style=for-the-badge" alt="EcoTrain downloads" height="40">
+  </a>
+</p>

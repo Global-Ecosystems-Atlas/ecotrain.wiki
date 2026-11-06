@@ -7,13 +7,13 @@ The EcoTrain Training and Validation Dataset is complemented by two datasets, th
 <br>
 <p align="center">
   <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
-    <img src="https://img.shields.io/badge/Download_EcoTrain-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="EcoTrain downloads" height="40">
+    <img src="https://img.shields.io/badge/Download_EcoTrain-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="EcoTrain downloads" width="300">
   </a>
 </p>
 <br>
 
 
-## Reference documents  <!-- Add paper here when ready, or in another section -->
+## Reference documents  <!-- Add paper DOI here when ready, or in another section -->
 
 This wiki is complemented by two documents that describe the design and production of EcoTrain in greater detail:
 

@@ -107,7 +107,7 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 ### Sampling strategy
 
 Each sample point is selected using one of four sampling strategies.
-- **`Stratified`**: the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions) (see [EcoTrain Sample Points dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points)).
+- **`Stratified`**: the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions) (see [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points)).
 - **`Interactive`**: the sample point is manually placed by an annotator at a location of interest.
 - **`Validation`**: the sample point reuses the location and identifier of an existing `Stratified` sample point and is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
 - **`Refinement`**: the sample point is manually placed by an annotator in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
@@ -228,7 +228,7 @@ Global coverage.
 - Latitude and longitude values are rounded to **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
 - Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
 - Percentage values are expressed as integers between **0 and 100**.
-- Grid cell identifiers follow the standardised **[EcoTrain Grid identification system](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)**.
+- Grid cell identifiers follow the standardised **[EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)** identification system.
 - Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
 - Pixel values follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
 - GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
@@ -262,9 +262,9 @@ Most training samples are annotated through satellite imagery interpretation, wh
 3. **_MFT1.1 Coastal river deltas_ are not mapped as a discrete EFG**, because they are inherently mosaics of other functional groups rather than a spatially uniform, independently identifiable unit.
 
 
-### Coordinate consistency with the EcoTrain Sample Points dataset
+### Coordinate consistency with the EcoTrain Sample Points
 
-Training samples in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding sample point (matched by `sample_id`) in the [EcoTrain Sample Points dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points). In practice, a small number of training samples may be slightly shifted relative to their original coordinates.
+Training samples in the EcoTrain Training and Validation Dataset are expected to share identical coordinates with the corresponding sample point (matched by `sample_id`) in the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points). In practice, a small number of training samples may be slightly shifted relative to their original coordinates.
 
 This can happen due to coordinate reprojection or rounding errors during the annotation process, when data is imported into or exported from the annotation software [OlmoEarth Studio](https://olmoearth.allenai.org/). This effect is more likely to occur near the poles, where projection distortion is greatest.
 

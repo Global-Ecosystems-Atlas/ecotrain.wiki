@@ -62,9 +62,9 @@ Global coverage.
 ## Conventions
 
 - Text fields are UTF-8 encoded.
-- Coordinates are expressed in **decimal degrees**.
-- Coordinate reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-- Latitude and longitude values are rounded to **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- Coordinates are expressed in decimal degrees.
+- Coordinate reference system is WGS84 (EPSG:4326), as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Latitude and longitude values are rounded to 6 decimal places, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
 - GeoJSON geometry arrays list longitude before latitude.
 - GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
 - GeoParquet files use Snappy compression.

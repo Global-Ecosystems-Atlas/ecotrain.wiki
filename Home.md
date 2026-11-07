@@ -24,13 +24,3 @@ These documents are static, while this wiki is a living document that evolves wi
 ## Release notes
 
 To view the latest changes and updates to the datasets, visit the [release notes](https://github.com/Global-Ecosystems-Atlas/ecotrain/releases) page.
-
-
-## Report an issue
-
-To report an error or inconsistency in the datasets, open a new issue on the [issue tracker](https://github.com/Global-Ecosystems-Atlas/ecotrain/issues).
-
-
-## Contact
-
-To ask a question about the datasets, contact [William Masson](mailto:william.masson@jcu.edu.au) or [Nick Murray](mailto:nicholas.murray@jcu.edu.au).

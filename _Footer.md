@@ -1,0 +1,1 @@
+Found an error or inconsistency? [Open an issue](https://github.com/Global-Ecosystems-Atlas/ecotrain/issues). Questions? Contact [William Masson](mailto:william.masson@jcu.edu.au) or [Nick Murray](mailto:nicholas.murray@jcu.edu.au).

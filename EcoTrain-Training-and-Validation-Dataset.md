@@ -1,11 +1,11 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset**, often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the **[IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org)**. Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the **[Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org)** initiative.
+The **EcoTrain Training and Validation Dataset**, often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
 
 <p align="center">
-<img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
+<img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
 <br>
-<em>Spatial distribution of training samples in the latest version of EcoTrain (v0.1.9)</em>
+<em>Spatial distribution of training samples in the latest version of EcoTrain</em>
 </p>
 
 
@@ -14,84 +14,18 @@ The **EcoTrain Training and Validation Dataset**, often simply referred to as **
 The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: **GeoJSON**, **zipped ESRI Shapefile**, **GeoParquet**, and **CSV**. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
 
 - **`ecotrain_pts`** — Point geometry at the reference location
+
 - **`ecotrain_10m`** — Square polygon (10 m x 10 m) centred on the reference location
+
 - **`ecotrain_100m`** — Square polygon (100 m x 100 m) centred on the reference location
 
-<div align="center"><b>⚠️ The data will be publicly available at the end of the year ⚠️</b></div><br>
-
-<table align="center">
-  <thead>
-    <tr>
-      <th colspan="4" align="center">
-        EcoTrain Training and Validation Dataset (v0.1.9 - latest)
-      </th>
-    </tr>
-    <tr>
-      <th></th>
-      <th align="center">Points</th>
-      <th align="center">Polygons 10 m</th>
-      <th align="center">Polygons 100 m</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        GeoJSON
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        Shapefile
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        GeoParquet
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        CSV
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-      <td align="center">
-        -
-      </td>
-    </tr>
-  </tbody>
-</table>
+<br>
+<p align="center">
+  <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
+    <img src="https://img.shields.io/badge/Download_EcoTrain-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="Download EcoTrain" width="300">
+  </a>
+</p>
+<br>
 
 
 ## Definitions
@@ -114,7 +48,7 @@ Each sample point is selected using one of four sampling strategies.
 
 ### Dominant and secondary EFG
 
-A sample point is annotated in two boxes centred on its reference location: a 10 m box and a 100 m box. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG is the one covering the largest area of the box, and the secondary EFG the one covering the second largest. If a box contains more than two EFGs, only these two are recorded. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
+A sample point is annotated in two boxes centred on its reference location: a **10 m box** and a **100 m box**. In each box, the annotator assigns a **dominant EFG** and, where a second EFG is present, a **secondary EFG**. The dominant EFG is the one covering the largest area of the box, and the secondary EFG the one covering the second largest. If a box contains more than two EFGs, only these two are recorded. This ranking is based on spatial extent, not on the annotator's confidence or the probability of one EFG over the other.
 
 For example, consider a sample point on a river bordered by a strip of rainforest.
 
@@ -148,9 +82,9 @@ The secondary EFG is therefore never the unchosen alternative to the dominant EF
 
 ### Data dictionary
 
-Two field name columns are provided: **Field name** is the standard name used across GeoJSON, GeoParquet, and CSV. **Short field name** is used exclusively in the ESRI Shapefile format, which imposes a 10-character limit on field names.
+Two field name columns are provided: `Field name` is the standard name used across GeoJSON, GeoParquet, and CSV. `Short field name` is used exclusively in the ESRI Shapefile format, which imposes a 10-character limit on field names.
 
-The **Required** column indicates whether a field is guaranteed to be populated. `Yes` means the field is always filled for every training sample. `No` means the field may be empty, depending on the training sample (e.g. optional comments, or a secondary EFG that is only recorded when a second EFG is present).
+The `Required` column indicates whether a field is guaranteed to be populated. `Yes` means the field is always filled for every training sample. `No` means the field may be empty, depending on the training sample (e.g. optional comments, or a secondary EFG that is only recorded when a second EFG is present).
 
 
 | Field name | Short field name | Description | Type | Required | Format | Constraint | Example |
@@ -210,7 +144,7 @@ The **Required** column indicates whether a field is guaranteed to be populated.
 
 ## Temporal coverage
 
-Observation period: **2025-01-01** until present
+Observation period: 2025-01-01 until present
 
 
 ## Spatial coverage
@@ -220,17 +154,17 @@ Global coverage.
 
 ## Conventions
 
-- Text fields are UTF-8 encoded for all formats.
+- Text fields are UTF-8 encoded.
 - Missing or not-applicable values are encoded as [tbd — confirm per format (empty string in CSV/GeoJSON, `null` in GeoParquet, blank in Shapefile DBF)].
-- Coordinates are expressed in **decimal degrees**.
-- Coordinate reference system is **WGS84 (EPSG:4326)** for all formats, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-- Longitude precedes latitude in GeoJSON geometry arrays.
-- Latitude and longitude values are rounded to **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
-- Dates follow the **[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)** standard using the date-only format YYYY-MM-DD.
-- Percentage values are expressed as integers between **0 and 100**.
-- Grid cell identifiers follow the standardised **[EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid)** identification system.
-- Confidence levels follow **[IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)** (Mastrandrea et al., 2010).
-- Pixel values follow the **[Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata)**.
+- Coordinates are expressed in decimal degrees.
+- Coordinate reference system is WGS84 (EPSG:4326), as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Latitude and longitude values are rounded to 6 decimal places, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- Dates follow the [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) standard using the date-only format YYYY-MM-DD.
+- Percentage values are expressed as integers between 0 and 100.
+- Grid cell identifiers follow the standardised [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid) identification system.
+- Confidence levels follow [IPCC uncertainty guidance](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf) (Mastrandrea et al., 2010).
+- Pixel values follow the [Global Ecosystems Atlas standard classification scheme](https://github.com/Global-Ecosystems-Atlas/metadata).
+- GeoJSON geometry arrays list longitude before latitude.
 - GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
 - GeoParquet files use Snappy compression.
 - GeoParquet polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).

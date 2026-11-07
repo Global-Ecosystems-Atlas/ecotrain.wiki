@@ -1,2 +1,2 @@
-To report an error or inconsistency, open an [issue](https://github.com/Global-Ecosystems-Atlas/ecotrain/issues).<br>
+To report an error or inconsistency, open an [issue](https://github.com/Global-Ecosystems-Atlas/ecotrain/issues).
 For any other question, contact [William Masson](mailto:william.masson@jcu.edu.au) or [Nick Murray](mailto:nicholas.murray@jcu.edu.au).

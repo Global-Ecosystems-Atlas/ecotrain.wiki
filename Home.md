@@ -1,8 +1,6 @@
 # EcoTrain wiki
 
-The [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset), often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). It is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
-
-The EcoTrain Training and Validation Dataset is complemented by two datasets, the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points) and the [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid).
+The [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset), often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). It is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative. The EcoTrain Training and Validation Dataset is complemented by two datasets, the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points) and the [EcoTrain Grid](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-grid).
 
 <br>
 <p align="center">
@@ -13,7 +11,7 @@ The EcoTrain Training and Validation Dataset is complemented by two datasets, th
 <br>
 
 
-## Reference documents  <!-- Add paper DOI here when ready, or in another section -->
+## Complementary documents  <!-- Add paper DOI here when ready, or in another section -->
 
 This wiki is complemented by two documents that describe the design and production of EcoTrain in greater detail:
 

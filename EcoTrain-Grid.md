@@ -1,6 +1,6 @@
 ## Overview
 
-The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the **[EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points)** and the **[EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset)**. This grid ensures consistent spatial support for machine learning workflows and data distribution.
+The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points) and the [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset). This grid ensures consistent spatial support for machine learning workflows and data distribution.
 
 <p align="center">
 <img width="960" height="473" alt="ecotrain_grid_v1_0_0_map_thumbnail" src="https://github.com/user-attachments/assets/340976c6-a5a5-4f3e-88c2-2138a8d6e46c" />
@@ -11,48 +11,19 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 
 The EcoTrain Grid is provided in three formats to ensure compatibility across different geospatial workflows:
 
-* **`ecotrain_grid_v1_0_0.geojson`**
-  The 800-cell grid in GeoJSON format. Best for web-based GIS and Python environments.
+- **`ecotrain_grid_v1_0_0.geojson`** — The 800-cell grid in GeoJSON format. Best for web-based GIS and Python environments.
 
-* **`ecotrain_grid_v1_0_0.zip`**
-  The 800-cell grid in zipped ESRI Shapefile format. Best for desktop GIS software like ArcGIS or QGIS.
+- **`ecotrain_grid_v1_0_0.zip`** — The 800-cell grid in zipped ESRI Shapefile format. Best for desktop GIS software like ArcGIS or QGIS.
 
-* **`ecotrain_grid_v1_0_0.parquet`**
-  The 800-cell grid in GeoParquet format. Best for cloud-native and large-scale analytical workflows (e.g. BigQuery, Google Earth Engine).
+- **`ecotrain_grid_v1_0_0.parquet`** — The 800-cell grid in GeoParquet format. Best for cloud-native and large-scale analytical workflows (e.g. BigQuery, Google Earth Engine).
 
-<table align="center">
-  <thead>
-    <tr>
-      <th colspan="3" align="center">
-        EcoTrain Grid (v1.0.0 - latest)
-      </th>
-    </tr>
-    <tr>
-      <th align="center">GeoJSON</th>
-      <th align="center">Shapefile</th>
-      <th align="center">GeoParquet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.geojson">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download GeoJSON">
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.zip">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download Shapefile">
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://storage.googleapis.com/gea_training_validation_data_prod_distribution/ecotrain/foundation/grid/latest/grid.parquet">
-          <img src="https://img.shields.io/badge/Download-brightgreen" alt="Download GeoParquet">
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<br>
+<p align="center">
+  <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
+    <img src="https://img.shields.io/badge/Download_EcoTrain_Grid-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="Download EcoTrain Grid" width="350">
+  </a>
+</p>
+<br>
 
 
 ## Data format and structure
@@ -90,14 +61,14 @@ Global coverage.
 
 ## Conventions
 
-* Text fields are UTF-8 encoded across all formats.
-* Coordinates are expressed in **decimal degrees**.
-* Spatial reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
-* Longitude precedes latitude in GeoJSON geometry arrays.
-* Latitude and longitude values are truncated to a maximum of **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
-* GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
-* GeoParquet files use Snappy compression.
-* Polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
+- Text fields are UTF-8 encoded.
+- Coordinates are expressed in **decimal degrees**.
+- Coordinate reference system is **WGS84 (EPSG:4326)**, as mandated by the GeoJSON specification ([RFC 7946, Section 4](https://datatracker.ietf.org/doc/html/rfc7946#section-4)).
+- Latitude and longitude values are rounded to **6 decimal places**, as suggested by the GeoJSON specification ([RFC 7946, Section 11.2](https://datatracker.ietf.org/doc/html/rfc7946#section-11.2)).
+- GeoJSON geometry arrays list longitude before latitude.
+- GeoParquet geometries are stored as WKB, as suggested by the GeoParquet specification ([v1.1, section wkb](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#wkb)).
+- GeoParquet files use Snappy compression.
+- GeoParquet polygon rings follow counterclockwise winding order, as suggested by the GeoParquet specification ([v1.1, section orientation](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md#orientation)).
 
 
 ## Glossary of Abbreviations

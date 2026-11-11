@@ -2,6 +2,14 @@
 
 The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used for spatial partitioning, indexing, and sampling of the [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points) and the [EcoTrain Training and Validation Dataset](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-training-and-validation-dataset). The grid provides a common spatial framework that supports geospatial workflows and data distribution.
 
+<br>
+<p align="center">
+  <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
+    <img src="https://img.shields.io/badge/Download_EcoTrain_Grid-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="Download EcoTrain Grid" width="350">
+  </a>
+</p>
+<br>
+
 <p align="center">
 <img width="960" height="473" alt="ecotrain_grid_v1_0_0_map_thumbnail" src="https://github.com/user-attachments/assets/340976c6-a5a5-4f3e-88c2-2138a8d6e46c" />
 </p>
@@ -10,14 +18,6 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 ## Files and formats
 
 The EcoTrain Grid is provided in three file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md).
-
-<br>
-<p align="center">
-  <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
-    <img src="https://img.shields.io/badge/Download_EcoTrain_Grid-446077?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOVY5SDVMMTIgMTZsNy03ek01IDE4djJoMTR2LTJINXoiLz48L3N2Zz4=" alt="Download EcoTrain Grid" width="350">
-  </a>
-</p>
-<br>
 
 
 ## Data dictionary

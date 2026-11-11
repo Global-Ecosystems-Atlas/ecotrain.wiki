@@ -9,7 +9,7 @@ The **EcoTrain Training and Validation Dataset**, often simply referred to as **
 </p>
 
 
-## Files included
+## Files and formats
 
 The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and [CSV](https://datatracker.ietf.org/doc/html/rfc4180). In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
 - **`ecotrain_pts`** — point at the reference location

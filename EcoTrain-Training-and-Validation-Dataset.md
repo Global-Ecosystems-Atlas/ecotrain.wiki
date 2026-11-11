@@ -11,12 +11,9 @@ The **EcoTrain Training and Validation Dataset**, often simply referred to as **
 
 ## Files included
 
-The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: **GeoJSON**, **zipped ESRI Shapefile**, **GeoParquet**, and **CSV**. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
-
+The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, GeoParquet, and CSV. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
 - **`ecotrain_pts`** — Point geometry at the reference location
-
 - **`ecotrain_10m`** — Square polygon (10 m x 10 m) centred on the reference location
-
 - **`ecotrain_100m`** — Square polygon (100 m x 100 m) centred on the reference location
 
 <br>
@@ -44,7 +41,7 @@ Each sample point is selected using one of four sampling strategies.
 - **`Stratified`**: the sample point is drawn from a spatially stratified design based on [RESOLVE Ecoregions](https://www.resolve.org/ecoregions) (see [EcoTrain Sample Points](https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-sample-points)).
 - **`Interactive`**: the sample point is manually placed by an annotator at a location of interest.
 - **`Validation`**: the sample point reuses the location and identifier of an existing `Stratified` sample point and is independently annotated by a different annotator, to support assessment of inter-annotator agreement.
-- **`Refinement`**: the sample point is manually placed by an annotator in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
+- **`Active learning`**: the sample point is manually placed by an annotator in an area where a model has low confidence or makes known classification errors, to improve the model's prediction accuracy.
 
 ### Dominant and secondary EFG
 
@@ -95,7 +92,7 @@ The `Required` column indicates whether a field is guaranteed to be populated. `
 | grid_id | grid_id | Identifier of the EcoTrain grid cell containing the training sample | String | Yes | | Values as defined by the EcoTrain Grid identification system | KK_13 |
 | dataset_id | dataset_id | Identifier of the training dataset from which the training sample originates | String | Yes | | | ecotrain_training_data |
 | method | method | Source of the information used to annotate the training sample | String | Yes | | Allowed values: `Satellite imagery`, `Fieldwork` | Satellite imagery |
-| sample_type | samp_type | Sampling strategy used to select the training sample | String | Yes | | Allowed values: `Stratified`, `Interactive`, `Validation`, `Refinement` (see [Sampling strategy](#sampling-strategy)) | Interactive |
+| sample_type | samp_type | Sampling strategy used to select the training sample | String | Yes | | Allowed values: `Stratified`, `Interactive`, `Validation`, `Active learning` (see [Sampling strategy](#sampling-strategy)) | Interactive |
 | get_version | get_v | Version of the IUCN Global Ecosystem Typology (GET) used to annotate the training sample | String | Yes | vX.Y | | v2.1 |
 | annotation_date | annot_date | Most recent date on which the training sample was annotated | Date | Yes | YYYY-MM-DD | | 2026-06-01 |
 | valid_start_date | start_date | Start date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-01-01 |

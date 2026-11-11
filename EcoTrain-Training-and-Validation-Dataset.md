@@ -2,20 +2,6 @@
 
 The **EcoTrain Training and Validation Dataset**, often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. Training samples are annotated primarily through satellite imagery interpretation. They are provided with three geometries: a point for the reference location, a 10 m polygon for the 10 m box, and a 100 m polygon for the 100 m box, each in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
 
-<p align="center">
-<img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
-<br>
-<em>Spatial distribution of training samples in the latest version of EcoTrain</em>
-</p>
-
-
-## Files and formats
-
-The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and [CSV](https://datatracker.ietf.org/doc/html/rfc4180). In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
-- **`ecotrain_pts`** — point at the reference location
-- **`ecotrain_10m`** — 10 m × 10 m square polygon, the 10 m box centred on the reference location
-- **`ecotrain_100m`** — 100 m × 100 m square polygon, the 100 m box centred on the reference location
-
 <br>
 <p align="center">
   <a href="https://github.com/Global-Ecosystems-Atlas/ecotrain/wiki/ecotrain-downloads">
@@ -23,6 +9,12 @@ The EcoTrain Training and Validation Dataset is provided in four file formats to
   </a>
 </p>
 <br>
+
+<p align="center">
+<img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
+<br>
+<em>Spatial distribution of training samples in the latest version of EcoTrain</em>
+</p>
 
 
 ## Definitions
@@ -35,12 +27,12 @@ The EcoTrain Training and Validation Dataset is provided in four file formats to
 
 ## Methodology
 
-This wiki is complemented by two documents that describe the design and production of EcoTrain in greater detail:
+This section summarises the parts of the methodology that are essential to understanding the dataset. The full methodology is described in two documents that cover the design and production of EcoTrain in greater detail:
 
 - [EcoTrain: Design and specification of a training and validation dataset to support global ecosystem mapping](#)
 - [EcoTrain: Standard Operating Procedure for the development of a global training and validation dataset representing Ecosystem Functional Groups](#)
 
-These documents are static, while this wiki is a living document that evolves with the dataset. In case of discrepancy, the wiki prevails. The sections below summarise the parts of the methodology that are essential to understanding the dataset. For a complete description, refer to the documents above.
+These documents are static, while this wiki is a living document that evolves with the dataset. In case of discrepancy, the wiki prevails.
 
 ### Sampling strategy
 
@@ -70,6 +62,14 @@ The secondary EFG is therefore never the unchosen alternative to the dominant EF
 100 m box: dominant F1.5 / secondary T1.1
 </em>
 </p>
+
+
+## Files and formats
+
+The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and [CSV](https://datatracker.ietf.org/doc/html/rfc4180). In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
+- **`ecotrain_pts`** — point at the reference location
+- **`ecotrain_10m`** — 10 m × 10 m square polygon, the 10 m box centred on the reference location
+- **`ecotrain_100m`** — 100 m × 100 m square polygon, the 100 m box centred on the reference location
 
 
 ## Data dictionary

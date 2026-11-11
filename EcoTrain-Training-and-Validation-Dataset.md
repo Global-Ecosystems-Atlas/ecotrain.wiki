@@ -11,7 +11,7 @@ The **EcoTrain Training and Validation Dataset**, often simply referred to as **
 
 ## Files included
 
-The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, GeoParquet, and CSV. In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
+The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and [CSV](https://datatracker.ietf.org/doc/html/rfc4180). In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
 - **`ecotrain_pts`** — point at the reference location
 - **`ecotrain_10m`** — 10 m × 10 m square polygon, the 10 m box centred on the reference location
 - **`ecotrain_100m`** — 100 m × 100 m square polygon, the 100 m box centred on the reference location
@@ -72,19 +72,7 @@ The secondary EFG is therefore never the unchosen alternative to the dominant EF
 </p>
 
 
-## Data format and structure
-
-### Format
-
-- File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md), and CSV.
-- Coordinate reference system: WGS84 (EPSG:4326)
-- Geometry type:
-  - `Point` (`ecotrain_pts`)
-  - `Polygon` (`ecotrain_10m`)
-  - `Polygon` (`ecotrain_100m`)
-
-
-### Data dictionary
+## Data dictionary
 
 Two field name columns are provided: `Field name` is the standard name used across GeoJSON, GeoParquet, and CSV. `Short field name` is used exclusively in the ESRI Shapefile format, which imposes a 10-character limit on field names.
 

@@ -9,13 +9,7 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 
 ## Files included
 
-The EcoTrain Grid is provided in three formats to ensure compatibility across different geospatial workflows:
-
-- **`ecotrain_grid_v1_0_0.geojson`** — The 800-cell grid in GeoJSON format. Best for web-based GIS and Python environments.
-
-- **`ecotrain_grid_v1_0_0.zip`** — The 800-cell grid in zipped ESRI Shapefile format. Best for desktop GIS software like ArcGIS or QGIS.
-
-- **`ecotrain_grid_v1_0_0.parquet`** — The 800-cell grid in GeoParquet format. Best for cloud-native and large-scale analytical workflows (e.g. BigQuery, Google Earth Engine).
+The EcoTrain Grid is provided in three formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, and  GeoParquet.
 
 <br>
 <p align="center">

@@ -1,6 +1,6 @@
 ## Overview
 
-The **EcoTrain Training and Validation Dataset**, often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. The data is acquired primarily through satellite imagery interpretation, and provided at three spatial supports (point, 10 m polygon, and 100 m polygon) and in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
+The **EcoTrain Training and Validation Dataset**, often simply referred to as **EcoTrain**, is a collection of training samples for **Ecosystem Functional Groups (EFGs)**, as defined in the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org). Each training sample is built around a reference location and describes the EFGs present within a 10 m box and a 100 m box centred on it. Training samples are annotated primarily through satellite imagery interpretation. They are provided with three geometries: a point for the reference location, a 10 m polygon for the 10 m box, and a 100 m polygon for the 100 m box, each in four file formats (GeoJSON, ESRI Shapefile, GeoParquet, and CSV). The dataset is designed for use in Earth observation, spatial modelling, and machine learning workflows, and contributes to the [Global Ecosystems Atlas (GEA)](https://www.globalecosystemsatlas.org) initiative.
 
 <p align="center">
 <img width="960" height="473" alt="Spatial distribution of training samples in the latest version of EcoTrain" src="https://github.com/user-attachments/assets/87f2f85e-9aad-4dc3-b31b-3570223a8c3b">
@@ -11,10 +11,10 @@ The **EcoTrain Training and Validation Dataset**, often simply referred to as **
 
 ## Files included
 
-The EcoTrain Training and Validation Dataset is provided in four formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, GeoParquet, and CSV. Three spatial supports are provided, sharing an identical attribute schema and differing only by geometry representation:
-- **`ecotrain_pts`** — Point geometry at the reference location
-- **`ecotrain_10m`** — Square polygon (10 m x 10 m) centred on the reference location
-- **`ecotrain_100m`** — Square polygon (100 m x 100 m) centred on the reference location
+The EcoTrain Training and Validation Dataset is provided in four file formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, GeoParquet, and CSV. In each format, it is split into three files, which share an identical attribute schema and differ only in geometry:
+- **`ecotrain_pts`** — point at the reference location
+- **`ecotrain_10m`** — 10 m × 10 m square polygon, the 10 m box centred on the reference location
+- **`ecotrain_100m`** — 100 m × 100 m square polygon, the 100 m box centred on the reference location
 
 <br>
 <p align="center">
@@ -34,6 +34,13 @@ The EcoTrain Training and Validation Dataset is provided in four formats to ensu
 
 
 ## Methodology
+
+This wiki is complemented by two documents that describe the design and production of EcoTrain in greater detail:
+
+- [EcoTrain: Design and specification of a training and validation dataset to support global ecosystem mapping](#)
+- [EcoTrain: Standard Operating Procedure for the development of a global training and validation dataset representing Ecosystem Functional Groups](#)
+
+These documents are static, while this wiki is a living document that evolves with the dataset. In case of discrepancy, the wiki prevails. The sections below summarise the parts of the methodology that are essential to understanding the dataset. For a complete description, refer to the documents above.
 
 ### Sampling strategy
 

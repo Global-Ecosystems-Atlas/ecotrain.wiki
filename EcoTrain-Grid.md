@@ -7,9 +7,9 @@ The **EcoTrain Grid** is a global tessellation consisting of 800 grid cells used
 </p>
 
 
-## Files included
+## Files and formats
 
-The EcoTrain Grid is provided in three formats to ensure compatibility across different geospatial workflows: GeoJSON, zipped ESRI Shapefile, and  GeoParquet.
+The EcoTrain Grid is provided in three file formats to ensure compatibility across different geospatial workflows: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), zipped [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md).
 
 <br>
 <p align="center">
@@ -20,16 +20,7 @@ The EcoTrain Grid is provided in three formats to ensure compatibility across di
 <br>
 
 
-## Data format and structure
-
-### Format
-
-* File formats: [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), [ESRI Shapefile](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf), and [GeoParquet](https://github.com/opengeospatial/geoparquet/blob/v1.1.0/format-specs/geoparquet.md).
-* Coordinate reference system: WGS84 (EPSG:4326)
-* Geometry type: `Polygon`
-
-
-### Data dictionary
+## Data dictionary
 
 | Field name | Description                                  | Type    | Required | Format        | Constraint                   | Example |
 | ---------- | -------------------------------------------- | ------- | -------- | ------------- | ---------------------------- | ------- |

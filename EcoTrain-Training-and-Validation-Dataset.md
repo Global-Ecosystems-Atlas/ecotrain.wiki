@@ -194,7 +194,7 @@ Training samples in the EcoTrain Training and Validation Dataset are expected to
 
 This can happen due to coordinate reprojection or rounding errors during the annotation process, when data is imported into or exported from the annotation software [OlmoEarth Studio](https://olmoearth.allenai.org/). This effect is more likely to occur near the poles, where projection distortion is greatest.
 
-Almost all training samples retain their exact original coordinates. Where a shift does occur, it is guaranteed to be under **1 metre**, a threshold considered acceptable in the context of ecosystem mapping.
+Almost all training samples retain their exact original coordinates. Where a shift does occur, it is guaranteed to be under **0.6 metre**, a threshold considered acceptable in the context of ecosystem mapping.
 
 
 ## Glossary of abbreviations

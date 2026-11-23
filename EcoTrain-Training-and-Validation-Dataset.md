@@ -89,24 +89,24 @@ The `Required` column indicates whether a field is guaranteed to be populated. `
 | method | method | Source of the information used to annotate the training sample | String | Yes | | Allowed values: `Satellite imagery`, `Fieldwork` | Satellite imagery |
 | sample_type | samp_type | Sampling strategy used to select the training sample | String | Yes | | Allowed values: `Stratified`, `Interactive`, `Validation`, `Active learning` (see [Sampling strategy](#sampling-strategy)) | Interactive |
 | get_version | get_v | Version of the IUCN Global Ecosystem Typology (GET) used to annotate the training sample | String | Yes | vX.Y | | v2.1 |
-| annotation_date | annot_date | Most recent date on which the training sample was annotated | Date | Yes | YYYY-MM-DD | | 2026-06-01 |
-| valid_start_date | start_date | Start date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-01-01 |
-| valid_end_date | end_date | End date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | Yes | YYYY-MM-DD | | 2025-12-31 |
+| annotation_date | annot_date | Most recent date on which the training sample was annotated | Date | No | YYYY-MM-DD | | 2026-06-01 |
+| valid_start_date | start_date | Start date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | No | YYYY-MM-DD | | 2025-01-01 |
+| valid_end_date | end_date | End date of the period during which the EFG assignments at the 10 m and 100 m scales are considered valid for the training sample | Date | No | YYYY-MM-DD | | 2025-12-31 |
 | data_provider | provider | Organisation or project providing the training sample | String | Yes | | | Global Ecosystems Atlas |
 | data_producer | producer | Group that annotated the training sample | String | Yes | | | JCU Global Ecology Lab | 
-| annotator_name | annot_name | Name of the person who annotated the training sample | String | Yes | | | Frankie |
+| annotator_name | annot_name | Name of the person who annotated the training sample | String | No | | | Frankie |
 | annotator_comment | annot_com | Comment from the annotator providing additional context for the training sample | String | No | | | Vine thicket along Nelly Bay Road |
-| get_efg_code_dominant_10m | efg_10m | Code of the dominant EFG within a 10 m box centred on the reference location | String | Yes | RealmBiome.EFG | Values as defined by the GET | T1.2 |
-| get_efg_name_dominant_10m | efgn_10m | Name of the dominant EFG within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
-| get_biome_name_dominant_10m | bion_10m | Name of the dominant biome within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical-subtropical forests biome |
-| get_realm_name_dominant_10m | rean_10m | Name of the dominant realm within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Terrestrial |
-| homogeneity_estimate_dominant_10m | hom_10m | Percentage area covered by the dominant EFG within the 10 m box centred on the reference location | Integer | Yes | | Range: 0–100 | 100 |
+| get_efg_code_dominant_10m | efg_10m | Code of the dominant EFG within a 10 m box centred on the reference location | String | No | RealmBiome.EFG | Values as defined by the GET | T1.2 |
+| get_efg_name_dominant_10m | efgn_10m | Name of the dominant EFG within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
+| get_biome_name_dominant_10m | bion_10m | Name of the dominant biome within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical-subtropical forests biome |
+| get_realm_name_dominant_10m | rean_10m | Name of the dominant realm within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | Terrestrial |
+| homogeneity_estimate_dominant_10m | hom_10m | Percentage area covered by the dominant EFG within the 10 m box centred on the reference location | Integer | No | | Range: 0–100 | 100 |
 | get_efg_code_dominant_100m | efg_100m | Code of the dominant EFG within a 100 m box centred on the reference location | String | No | RealmBiome.EFG | Values as defined by the GET | T1.2 |
 | get_efg_name_dominant_100m | efgn_100m | Name of the dominant EFG within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
 | get_biome_name_dominant_100m | bion_100m | Name of the dominant biome within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Tropical-subtropical forests biome |
 | get_realm_name_dominant_100m | rean_100m | Name of the dominant realm within a 100 m box centred on the reference location | String | No | | Values as defined by the GET | Terrestrial |
 | homogeneity_estimate_dominant_100m | hom_100m | Percentage area covered by the dominant EFG within the 100 m box centred on the reference location | Integer | No | | Range: 0–100 | 90 |
-| confidence_level_dominant | efg_conf | Confidence level in the annotation of the dominant EFG and its homogeneity at the 10 m and 100 m scales | Integer | Yes | | Range: 1–5 (1 = very low, 2 = low, 3 = medium, 4 = high, 5 = very high) | 3 |
+| confidence_level_dominant | efg_conf | Confidence level in the annotation of the dominant EFG and its homogeneity at the 10 m and 100 m scales | Integer | No | | Range: 1–5 (1 = very low, 2 = low, 3 = medium, 4 = high, 5 = very high) | 3 |
 | get_efg_code_secondary_10m | efg2_10m | Code of the secondary EFG within a 10 m box centred on the reference location, if present | String | No | RealmBiome.EFG | Values as defined by the GET | |
 | get_efg_name_secondary_10m | efg2n_10m | Name of the secondary EFG within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | |
 | get_biome_name_secondary_10m | bio2n_10m | Name of the secondary biome within a 10 m box centred on the reference location | String | No | | Values as defined by the GET | |

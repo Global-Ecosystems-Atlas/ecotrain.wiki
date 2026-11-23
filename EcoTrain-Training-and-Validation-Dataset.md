@@ -95,9 +95,7 @@ The `Required` column indicates whether a field is guaranteed to be populated. `
 | data_provider | provider | Organisation or project providing the training sample | String | Yes | | | Global Ecosystems Atlas |
 | data_producer | producer | Group that annotated the training sample | String | Yes | | | JCU Global Ecology Lab | 
 | annotator_name | annot_name | Name of the person who annotated the training sample | String | Yes | | | Frankie |
-| reviewer_name | rev_name | Name of the person who provided an independent review of the training sample, if applicable | String | No | | | |
 | annotator_comment | annot_com | Comment from the annotator providing additional context for the training sample | String | No | | | Vine thicket along Nelly Bay Road |
-| reviewer_comment | rev_com | Comment from the reviewer providing additional context or feedback | String | No | | | |
 | get_efg_code_dominant_10m | efg_10m | Code of the dominant EFG within a 10 m box centred on the reference location | String | Yes | RealmBiome.EFG | Values as defined by the GET | T1.2 |
 | get_efg_name_dominant_10m | efgn_10m | Name of the dominant EFG within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical/Subtropical dry forests and thickets |
 | get_biome_name_dominant_10m | bion_10m | Name of the dominant biome within a 10 m box centred on the reference location | String | Yes | | Values as defined by the GET | Tropical-subtropical forests biome |
